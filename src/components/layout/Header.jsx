@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-import { Menu, Repeat, ShieldCheck } from 'lucide-react'
+import { LogOut, Menu, Repeat, ShieldCheck } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Avatar, AvatarFallback } from '@/components/ui/avatar'
 import { ADMIN, usePerfilAtivo, useStore } from '@/store'
@@ -15,9 +15,15 @@ export default function Header({ titulo, aoAbrirMenu }) {
   const sair = useStore((s) => s.sair)
   const navigate = useNavigate()
 
+  // Trocar perfil e Sair encerram só a sessão: os dados de cada aluno continuam na store
   function trocarPerfil() {
     sair()
     navigate('/login')
+  }
+
+  function sairDaSessao() {
+    sair()
+    navigate('/login', { replace: true })
   }
 
   const subtitulo = perfil?.tipo === 'admin' ? ADMIN.descricao : nomeMatriz(perfil?.aluno?.matrizId)
@@ -43,6 +49,9 @@ export default function Header({ titulo, aoAbrirMenu }) {
           <Button variant="outline" className="h-10" onClick={trocarPerfil} aria-label="Trocar perfil">
             <Repeat aria-hidden="true" />
             <span className="hidden sm:inline">Trocar perfil</span>
+          </Button>
+          <Button variant="ghost" size="icon-lg" onClick={sairDaSessao} aria-label="Sair" title="Sair">
+            <LogOut className="size-5" aria-hidden="true" />
           </Button>
         </div>
       )}
