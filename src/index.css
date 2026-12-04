@@ -1,0 +1,124 @@
+@import "tailwindcss";
+/* Adições para o shadcn/ui: animações dos componentes e modo escuro só por classe .dark (fora do escopo) */
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.625rem;
+
+  --background: #FCFCFC;
+  --foreground: #343536;
+  --card: #FFFFFF;
+  --card-foreground: #343536;
+  --popover: #FFFFFF;
+  --popover-foreground: #343536;
+  --primary: #034EA2;
+  --primary-foreground: #FFFFFF;
+  --secondary: #E3EEFA;
+  --secondary-foreground: #034EA2;
+  --muted: #EFEFEF;
+  --muted-foreground: #6D6E70;
+  --accent: #E3EEFA;
+  --accent-foreground: #034EA2;
+  --destructive: #CF2E29;
+  --border: #DFDFDF;
+  --input: #DFDFDF;
+  --ring: #255897;
+
+  --imd-blue: #034EA2;
+  --imd-blue-dark: #255897;
+  --imd-blue-mid: #1A6EA7;
+  --imd-blue-light: #45A3E2;
+  --imd-cyan: #00A1E4;
+  --imd-blue-50: #E3EEFA;
+  --line: #95989A;
+  --panel: #F2F2F2;
+  --night: #091620;
+
+  --status-aprovada: #1B7A5F;   --status-aprovada-bg: #E6F4EF;   --status-aprovada-border: #229272;
+  --status-andamento: #FFFFFF;  --status-andamento-bg: #034EA2;  --status-andamento-border: #034EA2;
+  --status-liberada: #00699A;   --status-liberada-bg: #E5F6FD;   --status-liberada-border: #00A1E4;
+  --status-bloqueada: #5A5B5D;  --status-bloqueada-bg: #EFEFEF;  --status-bloqueada-border: #95989A;
+  --status-reprovada: #A8231F;  --status-reprovada-bg: #FBE9E8;  --status-reprovada-border: #CF2E29;
+  --status-planejada: #7A5600;  --status-planejada-bg: #FFF5D6;  --status-planejada-border: #7A5600;
+
+  --path-es: #2E3192;  --path-es-bg: #EBEBF7;
+  --path-cc: #6B6516;  --path-cc-bg: #F5F4DC;  --path-cc-marker: #AFA625;
+  --path-pes: #7F406D; --path-pes-bg: #F6EAF2;
+
+  --warning: #9A4A16; --warning-bg: #FBEEE5;
+}
+
+@theme inline {
+  --font-sans: "Hind", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-imd-blue: var(--imd-blue);
+  --color-imd-blue-dark: var(--imd-blue-dark);
+  --color-imd-blue-mid: var(--imd-blue-mid);
+  --color-imd-blue-light: var(--imd-blue-light);
+  --color-imd-cyan: var(--imd-cyan);
+  --color-imd-blue-50: var(--imd-blue-50);
+  --color-line: var(--line);
+  --color-panel: var(--panel);
+  --color-night: var(--night);
+
+  --color-status-aprovada: var(--status-aprovada);
+  --color-status-aprovada-bg: var(--status-aprovada-bg);
+  --color-status-aprovada-border: var(--status-aprovada-border);
+  --color-status-andamento: var(--status-andamento);
+  --color-status-andamento-bg: var(--status-andamento-bg);
+  --color-status-andamento-border: var(--status-andamento-border);
+  --color-status-liberada: var(--status-liberada);
+  --color-status-liberada-bg: var(--status-liberada-bg);
+  --color-status-liberada-border: var(--status-liberada-border);
+  --color-status-bloqueada: var(--status-bloqueada);
+  --color-status-bloqueada-bg: var(--status-bloqueada-bg);
+  --color-status-bloqueada-border: var(--status-bloqueada-border);
+  --color-status-reprovada: var(--status-reprovada);
+  --color-status-reprovada-bg: var(--status-reprovada-bg);
+  --color-status-reprovada-border: var(--status-reprovada-border);
+  --color-status-planejada: var(--status-planejada);
+  --color-status-planejada-bg: var(--status-planejada-bg);
+  --color-status-planejada-border: var(--status-planejada-border);
+
+  --color-path-es: var(--path-es);
+  --color-path-es-bg: var(--path-es-bg);
+  --color-path-cc: var(--path-cc);
+  --color-path-cc-bg: var(--path-cc-bg);
+  --color-path-cc-marker: var(--path-cc-marker);
+  --color-path-pes: var(--path-pes);
+  --color-path-pes-bg: var(--path-pes-bg);
+
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+}
