@@ -71,6 +71,39 @@ São 10 épicos, somando cerca de 18 dias-pessoa. Com 4 a 5 pessoas em 4 dias (1
 
 **Ordem de corte se faltar tempo:** (1) arrastar e soltar no planejamento, fica só com botões; (2) comparação lado a lado do E7; (3) E9 reduzido a editar disciplina, sem inclusão nem verificação de ciclo; (4) E6 reduzido a uma lista "pré-requisitos / libera" no detalhe da disciplina; (5) responsividade no celular.
 
+## Status da implementação
+
+Atualizado em 04/12/2026. Os 10 épicos estão implementados na `main`. Falta só publicar na Vercel e rodar o roteiro na URL publicada.
+
+| Épico | Status | Commit | Como foi verificado |
+| --- | --- | --- | --- |
+| E1 Fundação do app | Concluído | `c550ea2` | `e2e/e1.spec.js`: rotas, perfis, dado gravado sobrevive ao recarregar, gaveta no celular |
+| E2 Dados mockados | Concluído | `1d51fe0` | `npm run validar-dados`: 738 verificações ok; Ana 0% → 8%, Bruno 47%, Carla 85% |
+| E3 Acesso e perfis | Concluído | `8f14ce0` | `e2e/e3.spec.js`: login encenado, vínculo no primeiro acesso, erro de outro curso, troca de perfil sem perda de dados |
+| E4 Histórico acadêmico | Concluído | `92b9f29` | `e2e/e4.spec.js` e `e10-pronto.spec.js`: termo LGPD, envio encenado, erro de documento não autenticado, painel, mapa e planejamento atualizados |
+| E5 Painel de progresso | Concluído | `66ed9e4` | `e2e/e5.spec.js`: números comparados com `progressoAluno`, grade, filtros, detalhe, selo por equivalência, estado vazio |
+| E6 Mapa de pré-requisitos | Concluído | `4bd934c` | `e2e/e6.spec.js`: o que falta em toda disciplina bloqueada bate com `analisarRequisitos`; seleção e teclado |
+| E7 Caminho de foco | Concluído | `3376993` | `e2e/e7.spec.js` e `e10-pronto.spec.js`: troca de ênfase e certificados muda painel e planejamento; comparação IA × Ciência de Dados |
+| E8 Planejamento de semestres | Concluído | `c8df44b` | `e2e/e8.spec.js`: inclusão inválida bloqueada, limite de carga, aviso de dependentes, plano até o fim do curso, persistência |
+| E9 Administração da matriz | Concluído | `f5a335d` | `e2e/e9.spec.js`: edição, inclusão, arquivamento, bloqueio de ciclo e limite refletidos no aluno |
+| E10 Polimento e apresentação | Concluído, exceto a publicação | `66a1f1f` | `e10-auditoria.spec.js` (todas as telas, desktop e celular, axe sem violações); `e10-roteiro.spec.js` passa contra a build de produção local |
+
+**Resultado final:** `npm run build` ok, 61 testes Playwright passando juntos e o roteiro de ponta a ponta passando em `vite preview`.
+
+**Pendente:**
+
+- [ ] Publicar na Vercel. A CLI desta máquina não está autenticada: importar `silveira24/BTIPlus-Prototype` no painel da Vercel ou rodar `npx vercel login` e depois `npx vercel --prod`.
+- [ ] Rodar o roteiro na URL publicada e ensaiar a apresentação ([Roteiro de demonstração](Roteiro%20de%20demonstração.md)).
+
+**Decisões tomadas na implementação:**
+
+- O histórico é considerado desatualizado depois de 90 dias.
+- Atividades complementares não impedem "Plano conclui o curso"; aparecem como nota.
+- O Administrador vê só "Matriz" na navegação.
+- "Restaurar dados de demonstração" também fica na tela de login, como plano B da apresentação.
+
+Detalhes técnicos: [ARQUITETURA.md](ARQUITETURA.md) e [README](../README.md).
+
 ## Detalhamento dos épicos
 
 Cada épico lista as telas, as funcionalidades e o critério de pronto usado na apresentação.
