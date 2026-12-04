@@ -1,0 +1,1083 @@
+{
+ "fonte": "https://portal.imd.ufrn.br/portal/ensino/pes",
+ "consultadoEm": "2026-12-04",
+ "camposDoSaber": [
+  {
+   "id": "internet-das-coisas",
+   "nome": "Internet das Coisas",
+   "chMinima": 300,
+   "componentes": [
+    {
+     "codigo": "IMD0902",
+     "nome": "Introdução a Internet das Coisas",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD0904",
+     "nome": "Plataformas de Hardware para Internet das Coisas",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD0907",
+     "nome": "Tecnologias de Comunicação para Internet das Coisas",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD1151",
+     "nome": "Ciência de Dados",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0911",
+     "nome": "Aplicações em Internet das Coisas",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0912",
+     "nome": "Metodologia de Projeto de IoT",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0910",
+     "nome": "Segurança e Privacidade em Internet das Coisas",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0908",
+     "nome": "Computação Elástica para Internet das Coisas",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0913",
+     "nome": "Blockchain e Aplicações Descentralizadas",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0296",
+     "nome": "Projeto de IoT",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0297",
+     "nome": "CCNA1 - Introduction to Networks",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0298",
+     "nome": "CCNA2 - Switching, Routing, and Wireless Essentials",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0299",
+     "nome": "CCNA3 - Enterprise Networking, Security, and Automation",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0289",
+     "nome": "Fundamentos de Eletrônica para IoT",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD3002",
+     "nome": "Aprendizado de Máquina Supervisionado",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD3003",
+     "nome": "Aprendizado de Máquina Não-Supervisionado",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0290",
+     "nome": "Tópicos Especiais em Internet das Coisas “A”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0291",
+     "nome": "Tópicos Especiais em Internet das Coisas “B”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0292",
+     "nome": "Tópicos Especiais em Internet das Coisas “C”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0293",
+     "nome": "Tópicos Especiais em Internet das Coisas “D”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0294",
+     "nome": "Tópicos Especiais em Internet das Coisas “E”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0295",
+     "nome": "Tópicos Especiais em Internet das Coisas “F”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    }
+   ]
+  },
+  {
+   "id": "informática-educacional",
+   "nome": "Informática Educacional",
+   "chMinima": 360,
+   "componentes": [
+    {
+     "codigo": "IMD0523",
+     "nome": "Tecnologias Educacionais",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD0531",
+     "nome": "Práticas Educacionais Inovadoras com Tecnologias Digitais",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD0522",
+     "nome": "Jogos Digitais como Ferramenta Pedagógica",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0502",
+     "nome": "Processo de Desenvolvimento de Software Educacional",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0524",
+     "nome": "Educação a Distância",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0501",
+     "nome": "Fundamentos Pedagógicos para Informática Educacional",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0506",
+     "nome": "Sistemas Colaborativos de Apoio à Aprendizagem",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0511",
+     "nome": "Inteligência Artificial Aplicada a Educação",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0530",
+     "nome": "Software Livre, Educação e Cultura",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0525",
+     "nome": "Análise Computacional da Aprendizagem",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0526",
+     "nome": "Avaliação de Software Educacional",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0532",
+     "nome": "Multimídia Educacional",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0533",
+     "nome": "Mídia-Educação",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0534",
+     "nome": "Estatísticas Educacionais e Indicadores",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0250",
+     "nome": "Tópicos Especiais em Informática Educacional “A”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0251",
+     "nome": "Tópicos Especiais em Informática Educacional “B”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0252",
+     "nome": "Tópicos Especiais em Informática Educacional “C”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0253",
+     "nome": "Tópicos Especiais em Informática Educacional “D”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0254",
+     "nome": "Tópicos Especiais em Informática Educacional “E”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0255",
+     "nome": "Tópicos Especiais em Informática Educacional “F”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "ITE0001",
+     "nome": "Fundamentos das Tecnologias Educacionais",
+     "nivel": "pos",
+     "ch": 45,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "ITE0002",
+     "nome": "Metodologias Inovadoras de Ensino e Aprendizagem",
+     "nivel": "pos",
+     "ch": 45,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "ITE0004",
+     "nome": "Raciocínio Lógico e Resolução de Problemas",
+     "nivel": "pos",
+     "ch": 45,
+     "obrigatoria": false
+    }
+   ]
+  },
+  {
+   "id": "bioinformática",
+   "nome": "Bioinformática",
+   "chMinima": 420,
+   "componentes": [
+    {
+     "codigo": "ICE1024",
+     "nome": "Fundamentos de Bioinformática",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD0605",
+     "nome": "Seminários de Bioinformática",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "DBQ0048",
+     "nome": "Fundamentos de Bioquímica e Biologia Molecular",
+     "nivel": "graduacao",
+     "ch": 90,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "ICE1047",
+     "nome": "Fundamentos de Genética e Evolução",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD0609",
+     "nome": "Programação para Bioinformática",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD0607",
+     "nome": "Modelagem e Simulação Computacional",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "DBQ0044",
+     "nome": "Introdução a Biologia de Sistemas",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "DBQ0050",
+     "nome": "Bioinformática Estrutural",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0601",
+     "nome": "Bioestatística",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0610",
+     "nome": "Métodos de Bioinformática para Análise de Sequências Biológicas",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0611",
+     "nome": "Aprendizado de Máquina em Bioinformática",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0260",
+     "nome": "Tópicos Especiais em Bioinformática “A”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0261",
+     "nome": "Tópicos Especiais em Bioinformática “B”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0262",
+     "nome": "Tópicos Especiais em Bioinformática “C”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0263",
+     "nome": "Tópicos Especiais em Bioinformática “D”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0264",
+     "nome": "Tópicos Especiais em Bioinformática “E”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0265",
+     "nome": "Tópicos Especiais em Bioinformática “F”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    }
+   ]
+  },
+  {
+   "id": "jogos-digitais",
+   "nome": "Jogos Digitais",
+   "chMinima": 360,
+   "componentes": [
+    {
+     "codigo": "IMD0801",
+     "nome": "Mecânicas e Balanceamento de Jogos",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD0811",
+     "nome": "Motores de Jogos Digitais",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD0802",
+     "nome": "Design de Níveis de Jogos",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0521",
+     "nome": "Fundamentos de Jogos Digitais",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0821",
+     "nome": "Técnicas Avançadas para Motores de Jogos Digitais",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0812",
+     "nome": "Jogos em Rede Multiusuários",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "DIM0126",
+     "nome": "Inteligência Artificial para Jogos I",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0814",
+     "nome": "Inteligência Artificial para Jogos II",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0803",
+     "nome": "Jogos Sérios e Simulações",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0522",
+     "nome": "Jogos Digitais como Ferramenta Pedagógica",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0813",
+     "nome": "Projeto Integrado de Produção de Jogos",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "MUS5000",
+     "nome": "Áudio e Trilhas Sonoras para Jogos",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0280",
+     "nome": "Tópicos Especiais em Produção de Jogos Digitais “A”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0281",
+     "nome": "Tópicos Especiais em Produção de Jogos Digitais “B”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0282",
+     "nome": "Tópicos Especiais em Produção de Jogos Digitais “C”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0283",
+     "nome": "Tópicos Especiais em Produção de Jogos Digitais “D”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0284",
+     "nome": "Tópicos Especiais em Produção de Jogos Digitais “E”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0285",
+     "nome": "Tópicos Especiais em Produção de Jogos Digitais “F”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    }
+   ]
+  },
+  {
+   "id": "ciência-de-dados",
+   "nome": "Ciência de Dados",
+   "chMinima": 360,
+   "componentes": [
+    {
+     "codigo": "IMD1151",
+     "nome": "Ciência de Dados",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD1112",
+     "nome": "Ética e Dados",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1113",
+     "nome": "Probabilidade e Inferência",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1153",
+     "nome": "Análise Visual dos Dados",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1154",
+     "nome": "Modelagem Estatística dos Dados",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1155",
+     "nome": "Análise de Redes",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1130",
+     "nome": "Banco de Dados NoSQL",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1117",
+     "nome": "Álgebra Computacional",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1131",
+     "nome": "Projeto de Análise de Dados",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1132",
+     "nome": "Inteligência de Negócios",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD3002",
+     "nome": "Aprendizado de Máquina Supervisionado",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD3003",
+     "nome": "Aprendizado de Máquina Não-Supervisionado",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD1120",
+     "nome": "Tópicos Especiais em Ciência de Dados “A”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1121",
+     "nome": "Tópicos Especiais em Ciência de Dados “B”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1122",
+     "nome": "Tópicos Especiais em Ciência de Dados “C”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1123",
+     "nome": "Tópicos Especiais em Ciência de Dados “D”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1124",
+     "nome": "Tópicos Especiais em Ciência de Dados “E”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1125",
+     "nome": "Tópicos Especiais em Ciência de Dados “F”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    }
+   ]
+  },
+  {
+   "id": "inteligência-artificial",
+   "nome": "Inteligência Artificial",
+   "chMinima": 360,
+   "componentes": [
+    {
+     "codigo": "IMD3002",
+     "nome": "Aprendizado de Máquina Supervisionado",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD1114",
+     "nome": "Aprendizado Profundo",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD3003",
+     "nome": "Aprendizado de Máquina Não-Supervisionado",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1112",
+     "nome": "Ética e Dados",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1113",
+     "nome": "Probabilidade e Inferência",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1103",
+     "nome": "Aprendizado por Reforço",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1107",
+     "nome": "Processamento de Linguagem Natural",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1108",
+     "nome": "Visão Computacional",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1115",
+     "nome": "Processamento Digital de Imagem",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1116",
+     "nome": "Computação de Alto Desempenho",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1117",
+     "nome": "Álgebra Computacional",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0607",
+     "nome": "Modelagem e Simulação Computacional",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "DIM0126",
+     "nome": "Inteligência Artificial para Jogos I",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0814",
+     "nome": "Inteligência Artificial para Jogos II",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD0511",
+     "nome": "Inteligência Artificial Aplicada a Educação",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1152",
+     "nome": "Coleta e Raspagem de Dados",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD3004",
+     "nome": "IA Generativa",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD3005",
+     "nome": "MLOps",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "DIM0613",
+     "nome": "Inteligência Artificial",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1133",
+     "nome": "Aprendizado de Máquina Aplicado ao Mercado Financeiro",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1309",
+     "nome": "Transformação Digital",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD3011",
+     "nome": "Datacentric AI",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1120",
+     "nome": "Tópicos Especiais em Inteligência Artificial “A”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1121",
+     "nome": "Tópicos Especiais em Inteligência Artificial “B”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1122",
+     "nome": "Tópicos Especiais em Inteligência Artificial “C”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1123",
+     "nome": "Tópicos Especiais em Inteligência Artificial “D”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1124",
+     "nome": "Tópicos Especiais em Inteligência Artificial “E”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1125",
+     "nome": "Tópicos Especiais em Inteligência Artificial “F”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    }
+   ]
+  },
+  {
+   "id": "inovação-e-empreendedorismo",
+   "nome": "Inovação e Empreendedorismo",
+   "chMinima": 300,
+   "componentes": [
+    {
+     "codigo": "IMD1301",
+     "nome": "Empreendedorismo e Formação empreendedora",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD1307",
+     "nome": "Lançamento de startups I",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": true
+    },
+    {
+     "codigo": "IMD1303",
+     "nome": "Estudos de mercado",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1305",
+     "nome": "Gestão da inovação e atração de capital",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1306",
+     "nome": "Gestão de projetos e metodologias ágeis",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1308",
+     "nome": "Lançamento de startups II",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1151",
+     "nome": "Ciência de Dados",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1321",
+     "nome": "Proteção intelectual",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1309",
+     "nome": "Transformação digital",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "ECT1564",
+     "nome": "Gestão estratégica",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1318",
+     "nome": "Sistema de Desenvolvimento de Produtos",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1319",
+     "nome": "Gestão de Desenvolvimento de Serviços",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1320",
+     "nome": "Processo criativo",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1317",
+     "nome": "Marketing Digital",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1310",
+     "nome": "Tópicos Especiais em Inovação e Empreendedorismo “A”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1311",
+     "nome": "Tópicos Especiais em Inovação e Empreendedorismo “B”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1312",
+     "nome": "Tópicos Especiais em Inovação e Empreendedorismo “C”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1313",
+     "nome": "Tópicos Especiais em Inovação e Empreendedorismo “D”",
+     "nivel": "graduacao",
+     "ch": 60,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1314",
+     "nome": "Tópicos Especiais em Inovação e Empreendedorismo “E”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    },
+    {
+     "codigo": "IMD1315",
+     "nome": "Tópicos Especiais em Inovação e Empreendedorismo “F”",
+     "nivel": "graduacao",
+     "ch": 30,
+     "obrigatoria": false
+    }
+   ]
+  }
+ ],
+ "semEstruturaPublicada": [
+  {
+   "nome": "Sistemas de Informações Gerenciais",
+   "chMinima": 360
+  }
+ ]
+}

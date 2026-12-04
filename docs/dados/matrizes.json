@@ -1,0 +1,3506 @@
+[
+ {
+  "id": "geral",
+  "nome": "BTI - Formação geral",
+  "codigo": "03",
+  "vigencia": "2019.1",
+  "chMinima": 2600,
+  "chOptativaMinima": 1200,
+  "chComplementarMinima": 140,
+  "chMaxEletivos": 240,
+  "chMaxPeriodo": 480,
+  "chObrigatoria": 1260,
+  "prazoSemestres": {
+   "min": 7,
+   "max": 10
+  },
+  "componentes": [
+   {
+    "codigo": "ADM0065",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAN0007",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAN0012",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAN0024",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAT0261",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAT0262",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAT0263",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBG0047",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBG0048",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0047",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0048",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0050",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0052",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DGN0926",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DGN0927",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0024",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0036",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0090",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0091",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0092",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0093",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0094",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0095",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0096",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0097",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0098",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0099",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0126",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0138",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0340",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0404",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0415",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0436",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0437",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0501",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0502",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0505",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0516",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0517",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0518",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0522",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0524",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0529",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0530",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0531",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0548",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0549",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0550",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0601",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0605",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0606",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0610",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0611",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0612",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0613",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "EST0323",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FIS0311",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FIS0313",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FPE0087",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "HIS0037",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "ICE1024",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0011",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0044",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0102",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0103",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0105",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0106",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0107",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0108",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0112",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0122",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0211",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0212",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0230",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0231",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0232",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0233",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0234",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0235",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0236",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0240",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0241",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0242",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0243",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0244",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0245",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0246",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0260",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0261",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0262",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0263",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0264",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0265",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0266",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0270",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0271",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0272",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0273",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0274",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0275",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0276",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0287",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0288",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0289",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0290",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0291",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0292",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0293",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0294",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0295",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0296",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0297",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0298",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0299",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0308",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0309",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0319",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0320",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0321",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0322",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0323",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0325",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0326",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0328",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0331",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0333",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0334",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0335",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0336",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0337",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0403",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0404",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0405",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0406",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0407",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0408",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0409",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0410",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0411",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0412",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0413",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0414",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0415",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0416",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0417",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0419",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0420",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0421",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0422",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0423",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0424",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0425",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0500",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0501",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0502",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0503",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0505",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0509",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0510",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0511",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0512",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0513",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0515",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0517",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0518",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0519",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0520",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0521",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0522",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0523",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0524",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0525",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0526",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0527",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0530",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0531",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0601",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0602",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0603",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0605",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0607",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0608",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0701",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0702",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0703",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0704",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0707",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0708",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0710",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0711",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0712",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0713",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0718",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0725",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0801",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0802",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0803",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0811",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0812",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0814",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0821",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0822",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0902",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0903",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0904",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0905",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0907",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0908",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0911",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0912",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0920",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1101",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1102",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1103",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1104",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1105",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1106",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1107",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1108",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1110",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1112",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1114",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1115",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1116",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1130",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1131",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1132",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1133",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1152",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1153",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1154",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1155",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1202",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1203",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1204",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1219",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1302",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1303",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1304",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1305",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1306",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1308",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1309",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1310",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1311",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1312",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1313",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1314",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1315",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1320",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1321",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3001",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3002",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3003",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3004",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3005",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3011",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "LET0508",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "MAT0309",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "MAT0312",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "MAT0314",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0017",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD0018",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD0020",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1001",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1002",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1003",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1004",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD0024",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0027",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0028",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0034",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD1012",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0029",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0030",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0033",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0038",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0121",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0036",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "IMD0039",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "IMD0040",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "IMD0043",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "IMD0401",
+    "natureza": "obrigatoria",
+    "nivel": 6
+   }
+  ]
+ },
+ {
+  "id": "es",
+  "nome": "BTI - Ênfase em Desenvolvimento de Software",
+  "codigo": "02",
+  "vigencia": "2019.1",
+  "chMinima": 2600,
+  "chOptativaMinima": 360,
+  "chComplementarMinima": 140,
+  "chMaxEletivos": 240,
+  "chMaxPeriodo": 480,
+  "chObrigatoria": 2100,
+  "prazoSemestres": {
+   "min": 7,
+   "max": 10
+  },
+  "componentes": [
+   {
+    "codigo": "ADM0065",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAN0007",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAN0012",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAN0024",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAT0261",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBG0047",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBG0048",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0047",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0048",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0050",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0024",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0036",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0090",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0091",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0092",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0093",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0094",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0095",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0096",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0097",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0098",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0099",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0109",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0122",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0136",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0137",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0333",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0335",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0340",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0345",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0346",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0404",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0408",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0411",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0415",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0436",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0437",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0445",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0451",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0453",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0490",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0491",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0492",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0493",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0494",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0495",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0512",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0517",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0518",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0520",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0521",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0522",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0524",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0529",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0530",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0531",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0550",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0601",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0605",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0606",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0610",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0611",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0613",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "EST0323",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FIS0311",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FIS0313",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FPE0087",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "ICE1024",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0102",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0103",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0105",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0106",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0107",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0108",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0112",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0122",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0211",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0212",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0230",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0231",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0232",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0233",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0234",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0235",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0236",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0240",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0241",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0242",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0243",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0244",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0245",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0246",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0260",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0261",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0262",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0263",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0264",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0265",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0266",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0270",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0271",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0272",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0273",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0274",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0275",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0276",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0287",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0288",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0289",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0293",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0296",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0297",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0298",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0299",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0308",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0309",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0319",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0320",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0321",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0322",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0323",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0325",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0326",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0328",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0331",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0333",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0335",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0336",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0337",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0401",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0402",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0403",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0405",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0406",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0407",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0408",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0410",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0411",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0412",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0413",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0414",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0415",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0416",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0417",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0419",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0420",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0421",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0424",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0425",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0500",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0501",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0502",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0503",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0505",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0509",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0510",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0511",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0512",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0515",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0517",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0518",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0519",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0520",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0521",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0522",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0523",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0524",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0527",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0530",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0531",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0601",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0602",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0603",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0605",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0607",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0608",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0701",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0702",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0703",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0704",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0707",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0708",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0710",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0712",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0713",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0718",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0725",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0801",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0802",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0803",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0811",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0812",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0821",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0822",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0905",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0912",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0920",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1101",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1102",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1104",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1107",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1108",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1112",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1114",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1115",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1116",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1130",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1131",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1132",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1133",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1152",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1153",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1154",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1155",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1219",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1302",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1303",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1304",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1305",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1306",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1308",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1309",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1310",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1311",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1312",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1313",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1314",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1315",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1320",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1321",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3001",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3002",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3003",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3004",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3005",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3011",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "LET0508",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "MAT0309",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "MAT0312",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "MAT0314",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0017",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD0018",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD0020",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1001",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1002",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1003",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1004",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD0012",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0024",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0027",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0028",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0034",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0029",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0030",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0033",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0038",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0121",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "DIM0501",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "DIM0504",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "DIM0508",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "IMD0036",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "IMD0039",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "IMD0040",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "DIM0125",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "DIM0138",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "DIM0507",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "DIM0546",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "DIM0549",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "IMD0043",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "DIM0124",
+    "natureza": "obrigatoria",
+    "nivel": 6
+   },
+   {
+    "codigo": "DIM0505",
+    "natureza": "obrigatoria",
+    "nivel": 6
+   },
+   {
+    "codigo": "DIM0547",
+    "natureza": "obrigatoria",
+    "nivel": 6
+   },
+   {
+    "codigo": "DIM0511",
+    "natureza": "obrigatoria",
+    "nivel": 7
+   },
+   {
+    "codigo": "DIM0516",
+    "natureza": "obrigatoria",
+    "nivel": 7
+   },
+   {
+    "codigo": "DIM0548",
+    "natureza": "obrigatoria",
+    "nivel": 7
+   },
+   {
+    "codigo": "DIM0614",
+    "natureza": "obrigatoria",
+    "nivel": 7
+   }
+  ]
+ },
+ {
+  "id": "cc",
+  "nome": "BTI - Ênfase em Computação",
+  "codigo": "03",
+  "vigencia": "2019.1",
+  "chMinima": 2600,
+  "chOptativaMinima": 300,
+  "chComplementarMinima": 140,
+  "chMaxEletivos": 240,
+  "chMaxPeriodo": 480,
+  "chObrigatoria": 2160,
+  "prazoSemestres": {
+   "min": 7,
+   "max": 10
+  },
+  "componentes": [
+   {
+    "codigo": "ADM0065",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAN0007",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAN0012",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAN0024",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAT0261",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DAT0262",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBG0047",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBG0048",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0047",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0048",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DBQ0050",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DGN0927",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0024",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0036",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0090",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0091",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0092",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0093",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0094",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0095",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0096",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0097",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0098",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0099",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0126",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0436",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0448",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0451",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0501",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0502",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0505",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0516",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0517",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0518",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0522",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0524",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0529",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0530",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0531",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0548",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0611",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0613",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "DIM0616",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FIS0311",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FIS0313",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FIS0317",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "FPE0087",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "HIS0037",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "ICE1024",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0044",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0102",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0103",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0105",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0106",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0107",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0108",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0112",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0211",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0212",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0230",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0231",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0232",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0233",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0234",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0235",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0236",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0240",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0241",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0242",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0243",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0244",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0245",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0246",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0260",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0261",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0262",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0263",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0264",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0265",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0266",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0270",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0271",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0272",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0273",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0274",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0275",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0276",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0287",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0288",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0289",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0290",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0291",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0292",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0293",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0294",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0295",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0296",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0297",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0298",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0299",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0308",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0309",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0319",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0320",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0321",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0323",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0325",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0326",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0328",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0331",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0333",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0335",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0336",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0337",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0403",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0404",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0405",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0406",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0407",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0408",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0409",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0410",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0411",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0412",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0413",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0414",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0415",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0416",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0417",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0419",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0420",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0421",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0422",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0423",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0424",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0425",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0500",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0502",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0503",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0505",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0509",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0510",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0511",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0512",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0513",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0515",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0517",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0518",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0519",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0520",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0521",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0522",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0523",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0524",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0525",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0526",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0530",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0531",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0534",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0601",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0602",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0603",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0605",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0607",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0608",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0611",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0701",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0702",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0703",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0704",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0707",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0708",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0710",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0712",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0713",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0718",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0725",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0801",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0802",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0803",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0811",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0812",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0814",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0821",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0822",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0902",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0903",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0904",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0905",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0907",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0908",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0911",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0912",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0913",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0920",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1101",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1102",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1103",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1104",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1105",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1107",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1108",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1110",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1112",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1114",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1115",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1116",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1130",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1131",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1132",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1133",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1152",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1153",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1154",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1155",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1219",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1302",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1303",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1304",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1305",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1306",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1308",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1309",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1310",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1311",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1312",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1313",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1314",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1315",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1317",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1318",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1319",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1320",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD1321",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3001",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3002",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3003",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3004",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3005",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD3011",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "LEM2020",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "LEM2021",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "LET0508",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "MAT0314",
+    "natureza": "optativa"
+   },
+   {
+    "codigo": "IMD0017",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD0018",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD0020",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1001",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1002",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1003",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD1004",
+    "natureza": "obrigatoria",
+    "nivel": 1
+   },
+   {
+    "codigo": "IMD0024",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0027",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0028",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0034",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD1012",
+    "natureza": "obrigatoria",
+    "nivel": 2
+   },
+   {
+    "codigo": "IMD0029",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0030",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0033",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0038",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0121",
+    "natureza": "obrigatoria",
+    "nivel": 3
+   },
+   {
+    "codigo": "IMD0039",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "IMD0040",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "IMD0120",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "MAT0309",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "MAT0312",
+    "natureza": "obrigatoria",
+    "nivel": 4
+   },
+   {
+    "codigo": "DIM0404",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "DIM0549",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "DIM0601",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "EST0323",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "IMD0122",
+    "natureza": "obrigatoria",
+    "nivel": 5
+   },
+   {
+    "codigo": "DIM0138",
+    "natureza": "obrigatoria",
+    "nivel": 6
+   },
+   {
+    "codigo": "DIM0605",
+    "natureza": "obrigatoria",
+    "nivel": 6
+   },
+   {
+    "codigo": "DIM0606",
+    "natureza": "obrigatoria",
+    "nivel": 6
+   },
+   {
+    "codigo": "IMD0036",
+    "natureza": "obrigatoria",
+    "nivel": 6
+   },
+   {
+    "codigo": "IMD0401",
+    "natureza": "obrigatoria",
+    "nivel": 6
+   },
+   {
+    "codigo": "DIM0124",
+    "natureza": "obrigatoria",
+    "nivel": 7
+   },
+   {
+    "codigo": "DIM0437",
+    "natureza": "obrigatoria",
+    "nivel": 7
+   },
+   {
+    "codigo": "DIM0438",
+    "natureza": "obrigatoria",
+    "nivel": 7
+   },
+   {
+    "codigo": "DIM0610",
+    "natureza": "obrigatoria",
+    "nivel": 7
+   }
+  ]
+ }
+]

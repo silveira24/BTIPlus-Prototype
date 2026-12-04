@@ -1,0 +1,5447 @@
+[
+ {
+  "codigo": "ADM0065",
+  "nome": "RESPONSABILIDADE SOCIOAMBIENTAL",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "ADM0516",
+    "APS1004"
+   ]
+  },
+  "idSigaa": "2041507"
+ },
+ {
+  "codigo": "DAN0007",
+  "nome": "ANTROPOLOGIA AFRO-BRASILEIRA",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "43193"
+ },
+ {
+  "codigo": "DAN0012",
+  "nome": "CULTURA E MEIO AMBIENTE",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26528"
+ },
+ {
+  "codigo": "DAN0024",
+  "nome": "DIREITOS HUMANOS, DIVERSIDADE CULTURAL E RELAÇÕES ÉTNICO-RACIAIS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "59634"
+ },
+ {
+  "codigo": "DAT0261",
+  "nome": "TÉCNICAS DE ILUSTRAÇÃO E STORYBOARD",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "64877"
+ },
+ {
+  "codigo": "DAT0262",
+  "nome": "PERSONAGENS E NARRATIVAS PARA JOGOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "64878"
+ },
+ {
+  "codigo": "DAT0263",
+  "nome": "ANIMAÇÃO DE MODELOS PARA JOGOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "64879"
+ },
+ {
+  "codigo": "DBG0047",
+  "nome": "GENETICA",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55939"
+ },
+ {
+  "codigo": "DBG0048",
+  "nome": "EVOLUÇÃO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55940"
+ },
+ {
+  "codigo": "DBQ0044",
+  "nome": "INTRODUÇÃO A BIOLOGIA DE SISTEMAS",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "59413"
+ },
+ {
+  "codigo": "DBQ0047",
+  "nome": "QUÍMICA GERAL E ORGÂNICA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "62381"
+ },
+ {
+  "codigo": "DBQ0048",
+  "nome": "FUNDAMENTOS DE BIOQUÍMICA E BIOLOGIA MOLECULAR",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "62382"
+ },
+ {
+  "codigo": "DBQ0050",
+  "nome": "BIOINFORMÁTICA ESTRUTURAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "68447"
+ },
+ {
+  "codigo": "DBQ0052",
+  "nome": "INTRODUÇÃO AO R",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "68509"
+ },
+ {
+  "codigo": "DGN0926",
+  "nome": "CRIAÇÃO DE MODELOS PARA JOGOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "66424"
+ },
+ {
+  "codigo": "DGN0927",
+  "nome": "DESIGN DE INTERFACES PARA JOGOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "66426"
+ },
+ {
+  "codigo": "DIM0024",
+  "nome": "SEMINARIO DE COMPUTACAO",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26904"
+ },
+ {
+  "codigo": "DIM0036",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26908"
+ },
+ {
+  "codigo": "DIM0090",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO I",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26915"
+ },
+ {
+  "codigo": "DIM0091",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO II",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26916"
+ },
+ {
+  "codigo": "DIM0092",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO III",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26917"
+ },
+ {
+  "codigo": "DIM0093",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO IV",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26918"
+ },
+ {
+  "codigo": "DIM0094",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO V",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26919"
+ },
+ {
+  "codigo": "DIM0095",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO VI",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26920"
+ },
+ {
+  "codigo": "DIM0096",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO VII",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26921"
+ },
+ {
+  "codigo": "DIM0097",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO VIII",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26922"
+ },
+ {
+  "codigo": "DIM0098",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO IX",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26923"
+ },
+ {
+  "codigo": "DIM0099",
+  "nome": "TOPICOS ESPECIAIS EM COMPUTACAO X",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26924"
+ },
+ {
+  "codigo": "DIM0109",
+  "nome": "INTRODUÇÃO A CIRCUITOS LÓGICOS",
+  "ch": 90,
+  "tipo": "bloco",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2022853",
+  "obs": "Página do SIGAA indisponível; requisitos não obtidos."
+ },
+ {
+  "codigo": "DIM0122",
+  "nome": "TECNOLOGIA DA INFORMAÇÃO NA SAÚDE",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "64923"
+ },
+ {
+  "codigo": "DIM0124",
+  "nome": "PROGRAMAÇÃO CONCORRENTE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD0036",
+      "DIM0131",
+      "DIM0615",
+      "IMD0042"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "IMD0040",
+      "DIM0116",
+      "DIM0176"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0542",
+    "DIM0612"
+   ]
+  },
+  "idSigaa": "66373"
+ },
+ {
+  "codigo": "DIM0125",
+  "nome": "BANCO DE DADOS",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DIM0116"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0434",
+    "DIM0541"
+   ]
+  },
+  "idSigaa": "66374"
+ },
+ {
+  "codigo": "DIM0126",
+  "nome": "INTELIGÊNCIA ARTIFICIAL PARA JOGOS I",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD0033",
+      "EST0165"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "IMD0040",
+      "DIM0176"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "68133"
+ },
+ {
+  "codigo": "DIM0136",
+  "nome": "TRATAMENTO DE EXCEÇÕES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0116",
+    "IMD0040"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69663"
+ },
+ {
+  "codigo": "DIM0137",
+  "nome": "BANCOS DE DADOS NÃO RELACIONAIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "DIM0125",
+      "DIM0541",
+      "IMD0401",
+      "DIM0114"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "DIM0546",
+      "IMD0404"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69664"
+ },
+ {
+  "codigo": "DIM0138",
+  "nome": "PROJETO DETALHADO DE SOFTWARE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DIM0116"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0600",
+    "DIM0506"
+   ]
+  },
+  "idSigaa": "69698"
+ },
+ {
+  "codigo": "DIM0333",
+  "nome": "ELEM.DE PESQ.OPER.APLIC. A INDUST.DO PETROLEO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0029",
+    "DIM0119"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26930"
+ },
+ {
+  "codigo": "DIM0335",
+  "nome": "APLIC.DE GRAFOS A EXPLOR.E DISTRIB.DO PETROLEO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0429",
+    "DIM0328",
+    "DIM0315",
+    "DIM0013",
+    "DIM0111",
+    "DIM0117",
+    "IMD0039",
+    "DIM0193"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "21752"
+ },
+ {
+  "codigo": "DIM0340",
+  "nome": "FORMACAO HUMANISTICA EM COMPUTACAO",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "26931"
+ },
+ {
+  "codigo": "DIM0345",
+  "nome": "EMPREENDEDORISMO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "E",
+   "args": [
+    "PRO0207",
+    {
+     "op": "OU",
+     "args": [
+      "PRO0208",
+      "PRO0209",
+      "PRO0210"
+     ]
+    }
+   ]
+  },
+  "idSigaa": "25764"
+ },
+ {
+  "codigo": "DIM0346",
+  "nome": "GERENCIAMENTO E SEGURANCA EM REDES DE COMPUTADORES",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DCA0450",
+    "DIM0061",
+    "DIM0438",
+    "DCA0113",
+    "DIM0500",
+    "IMD0043"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "21083"
+ },
+ {
+  "codigo": "DIM0404",
+  "nome": "CALCULO NUMERICO PARA CIENCIA DA COMPUTACAO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "MAT0312",
+      "MAT0346",
+      "MAT0031"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "MAT0343",
+      "MAT0309",
+      "MAT0319",
+      "MAT0421"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0040",
+  "idSigaa": "23558"
+ },
+ {
+  "codigo": "DIM0408",
+  "nome": "MODELOS E ALGORITMOS EM OTIMIZACAO COMBINATORIA",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": "DIM0406",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "21774"
+ },
+ {
+  "codigo": "DIM0411",
+  "nome": "PROCESSAMENTO DE IMAGENS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "MAT0345",
+      "IMD0024"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "DIM0193",
+      "IMD0039",
+      "DIM0117"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "IMD0040",
+      "DIM0116",
+      "DIM0176"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "21705"
+ },
+ {
+  "codigo": "DIM0415",
+  "nome": "LOGICAS NAO-CLASSICAS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "FIL0103",
+    "DIM0505",
+    "DIM0601"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "21717"
+ },
+ {
+  "codigo": "DIM0436",
+  "nome": "ESPECIFICACAO E VERIFICACAO DE PROGRAMAS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "DIM0430",
+      "DIM0110"
+     ]
+    },
+    {
+     "op": "E",
+     "args": [
+      {
+       "op": "OU",
+       "args": [
+        "DIM0610",
+        "DIM0157"
+       ]
+      },
+      {
+       "op": "OU",
+       "args": [
+        "IMD0039",
+        "DIM0117",
+        "DIM0193"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0072",
+    "DIM0336"
+   ]
+  },
+  "idSigaa": "21787"
+ },
+ {
+  "codigo": "DIM0437",
+  "nome": "LINGUAGENS DE PROGRAMACAO: CONCEITOS E PARADIGMAS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "DIM0601",
+      {
+       "op": "OU",
+       "args": [
+        "IMD0040",
+        "DIM0116"
+       ]
+      }
+     ]
+    },
+    {
+     "op": "E",
+     "args": [
+      "DIM0606",
+      "DIM0176"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0304",
+  "idSigaa": "21783"
+ },
+ {
+  "codigo": "DIM0438",
+  "nome": "REDES DE COMPUTADORES",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0432",
+    "DIM0431",
+    "IMD0041",
+    "IMD0121",
+    "DIM0127"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0061",
+    "IMD0043"
+   ]
+  },
+  "idSigaa": "21790"
+ },
+ {
+  "codigo": "DIM0445",
+  "nome": "COMPUTABILIDADE",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "DIM0606",
+    {
+     "op": "OU",
+     "args": [
+      "DIM0157",
+      "DIM0601",
+      "DIM0610"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "40136"
+ },
+ {
+  "codigo": "DIM0448",
+  "nome": "QUALIDADE DE SOFTWARE",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "DIM0519",
+  "idSigaa": "2040707"
+ },
+ {
+  "codigo": "DIM0451",
+  "nome": "COMPUTAÇÃO GRÁFICA I",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0404",
+    {
+     "op": "E",
+     "args": [
+      "ECT3401",
+      "DCA3303"
+     ]
+    },
+    {
+     "op": "E",
+     "args": [
+      {
+       "op": "OU",
+       "args": [
+        "MAT0345",
+        "IMD0024"
+       ]
+      },
+      {
+       "op": "OU",
+       "args": [
+        "IMD0039",
+        "DIM0117",
+        "DIM0193"
+       ]
+      },
+      {
+       "op": "OU",
+       "args": [
+        "MAT0309",
+        "MAT0319",
+        "MAT0421"
+       ]
+      },
+      {
+       "op": "OU",
+       "args": [
+        "IMD0040",
+        "DIM0116",
+        "DIM0176"
+       ]
+      },
+      {
+       "op": "OU",
+       "args": [
+        "MAT1503",
+        "IMD0034"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0435",
+    "DIM0102",
+    "DCA0114"
+   ]
+  },
+  "idSigaa": "2040950"
+ },
+ {
+  "codigo": "DIM0453",
+  "nome": "TREINAMENTO AVANCADO PARA COMPETICOES DE PROGRAMACAO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0110",
+    "DIM0410"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "43523"
+ },
+ {
+  "codigo": "DIM0490",
+  "nome": "TÓPICOS ESPECIAIS EM COMPUTAÇÃO XI",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2040700"
+ },
+ {
+  "codigo": "DIM0491",
+  "nome": "TÓPICOS ESPECIAIS EM COMPUTAÇÃO XII",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2040701"
+ },
+ {
+  "codigo": "DIM0492",
+  "nome": "TÓPICOS ESPECIAIS EM COMPUTAÇÃO XIII",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2040702"
+ },
+ {
+  "codigo": "DIM0493",
+  "nome": "TÓPICOS ESPECIAIS EM COMPUTAÇÃO XVI",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2040703"
+ },
+ {
+  "codigo": "DIM0494",
+  "nome": "TÓPICOS ESPECIAIS EM COMPUTAÇÃO XV",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2040704"
+ },
+ {
+  "codigo": "DIM0495",
+  "nome": "TÓPICOS ESPECIAIS EM COMPUTAÇÃO XIV",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2040705"
+ },
+ {
+  "codigo": "DIM0501",
+  "nome": "BOAS PRÁTICAS DE PROGRAMAÇÃO",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0120",
+    "IMD0030",
+    "DIM0176",
+    "DCA3303",
+    "DCA1202"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054904"
+ },
+ {
+  "codigo": "DIM0502",
+  "nome": "PROGRAMAÇÃO DISTRIBUÍDA",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "IMD0042",
+      "IMD0043"
+     ]
+    },
+    "DIM0500"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0444",
+    "DIM0614"
+   ]
+  },
+  "idSigaa": "2054957"
+ },
+ {
+  "codigo": "DIM0504",
+  "nome": "ANÁLISE E PROJETO ORIENTADO A OBJETOS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DIM0116"
+   ]
+  },
+  "equivalencias": "DIM0107",
+  "idSigaa": "2054906"
+ },
+ {
+  "codigo": "DIM0505",
+  "nome": "LÓGICA APLICADA A ENGENHARIA DE SOFTWARE",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD0038",
+      "DIM0121"
+     ]
+    },
+    "DCA0100"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0430",
+  "idSigaa": "2054905"
+ },
+ {
+  "codigo": "DIM0507",
+  "nome": "TESTE DE SOFTWARE I",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DIM0116"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054911"
+ },
+ {
+  "codigo": "DIM0508",
+  "nome": "PROJETO DE INTERFACES DE USUÁRIO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0120",
+    "IMD0030",
+    "DIM0176"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054912"
+ },
+ {
+  "codigo": "DIM0511",
+  "nome": "ENGENHARIA DE REQUISITOS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": "DIM0504",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054914"
+ },
+ {
+  "codigo": "DIM0512",
+  "nome": "TESTE DE SOFTWARE II",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0507",
+    "IMD0412"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054915"
+ },
+ {
+  "codigo": "DIM0516",
+  "nome": "MÉTODOS FORMAIS DE ENGENHARIA DE SOFTWARE",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0505",
+    {
+     "op": "E",
+     "args": [
+      {
+       "op": "OU",
+       "args": [
+        "DIM0610",
+        "DIM0157"
+       ]
+      },
+      {
+       "op": "OU",
+       "args": [
+        "IMD0039",
+        "DIM0117",
+        "DIM0193"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0419",
+  "idSigaa": "2054919"
+ },
+ {
+  "codigo": "DIM0517",
+  "nome": "GERÊNCIA DE CONFIGURAÇÃO E MUDANÇAS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0116",
+    "IMD0040",
+    "DIM0176"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054921"
+ },
+ {
+  "codigo": "DIM0518",
+  "nome": "PLANEJAMENTO E GERENCIAMENTO DE PROJETOS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DIM0116",
+    {
+     "op": "E",
+     "args": [
+      "DIM0176",
+      "DIM0119"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054922"
+ },
+ {
+  "codigo": "DIM0520",
+  "nome": "MODELAGEM DE PROCESSOS DE NEGÓCIO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0504",
+    {
+     "op": "OU",
+     "args": [
+      "DIM0506",
+      "DIM0600",
+      "DIM0138"
+     ]
+    },
+    "DIM0162"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054923"
+ },
+ {
+  "codigo": "DIM0521",
+  "nome": "DESENVOLVIMENTO DE SOFTWARE DE TEMPO-REAL",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD0036",
+      "IMD0042",
+      "DIM0615",
+      "DIM0131"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "DIM0600",
+      "DIM0506",
+      "DIM0138"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054924"
+ },
+ {
+  "codigo": "DIM0522",
+  "nome": "LINHAS DE PRODUTO DE SOFTWARE",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DIM0116"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054925"
+ },
+ {
+  "codigo": "DIM0524",
+  "nome": "DESENVOLVIMENTO DE SISTEMAS PARA DISPOSITIVOS MÓVEIS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DIM0111",
+    "DIM0116",
+    {
+     "op": "E",
+     "args": [
+      "DIM0176",
+      {
+       "op": "OU",
+       "args": [
+        "DIM0117",
+        "DIM0193"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054927"
+ },
+ {
+  "codigo": "DIM0529",
+  "nome": "DESENVOLVIMENTO EM TIMES",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "DIM0314",
+  "idSigaa": "2054928"
+ },
+ {
+  "codigo": "DIM0530",
+  "nome": "DESENVOLVIMENTO DE JOGOS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": "DIM0111",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054929"
+ },
+ {
+  "codigo": "DIM0531",
+  "nome": "TÓPICOS ESPECIAIS EM ENGENHARIA DE SOFTWARE I",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "2054930"
+ },
+ {
+  "codigo": "DIM0546",
+  "nome": "DESENVOLVIMENTO DE SISTEMAS WEB I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0030",
+    "DIM0120",
+    "DIM0176"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0404",
+    "DIM0543",
+    "DIM0513"
+   ]
+  },
+  "idSigaa": "52867"
+ },
+ {
+  "codigo": "DIM0547",
+  "nome": "DESENVOLVIMENTO DE SISTEMAS WEB II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "DIM0546",
+      "IMD0404"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "IMD0040",
+      "DIM0116"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "IMD0409",
+  "idSigaa": "52870"
+ },
+ {
+  "codigo": "DIM0548",
+  "nome": "ENGENHARIA DE LINGUAGENS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD0039",
+      "DIM0117"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "IMD0040",
+      "DIM0016"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52813"
+ },
+ {
+  "codigo": "DIM0549",
+  "nome": "GRAFOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0039",
+    "DIM0117",
+    {
+     "op": "E",
+     "args": [
+      "DCA0204",
+      "DCA0434"
+     ]
+    },
+    "DCA3503",
+    "DIM0193"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0412",
+  "idSigaa": "52866"
+ },
+ {
+  "codigo": "DIM0550",
+  "nome": "MÉTODOS EXPERIMENTAIS EM ENGENHARIA DE SOFTWARE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0033",
+    "DIM0132",
+    "EST0323"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52811"
+ },
+ {
+  "codigo": "DIM0601",
+  "nome": "FUNDAMENTOS MATEMÁTICOS DA COMPUTAÇÃO III",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0038",
+    "DIM0121"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52972"
+ },
+ {
+  "codigo": "DIM0605",
+  "nome": "PROJETO E ANÁLISE DE ALGORITMOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "DIM0549",
+  "coRequisitos": null,
+  "equivalencias": "DIM0406",
+  "idSigaa": "52973"
+ },
+ {
+  "codigo": "DIM0606",
+  "nome": "LINGUAGENS FORMAIS E AUTÔMATOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0601",
+    "DIM0323",
+    "DIM0422",
+    "MAT0227",
+    "DCA3206",
+    "DCA0100",
+    "DIM0450",
+    "DIM0155",
+    "DIM0197"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0439",
+  "idSigaa": "52974"
+ },
+ {
+  "codigo": "DIM0610",
+  "nome": "LÓGICA COMPUTACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0038",
+    "DIM0121",
+    "DIM0155"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0157",
+  "idSigaa": "52975"
+ },
+ {
+  "codigo": "DIM0611",
+  "nome": "COMPILADORES",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "DIM0437",
+    "DIM0606"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0442",
+  "idSigaa": "52990"
+ },
+ {
+  "codigo": "DIM0612",
+  "nome": "PROGRAMAÇÃO CONCORRENTE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "IMD0042",
+      "IMD0040"
+     ]
+    },
+    {
+     "op": "E",
+     "args": [
+      {
+       "op": "OU",
+       "args": [
+        "DIM0500",
+        {
+         "op": "E",
+         "args": [
+          "DIM0431",
+          "DIM0432",
+          "DIM0438"
+         ]
+        }
+       ]
+      },
+      "DIM0108"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0542",
+    "DIM0124"
+   ]
+  },
+  "idSigaa": "55369"
+ },
+ {
+  "codigo": "DIM0613",
+  "nome": "INTELIGENCIA ARTIFICIAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "EST0165",
+      "DIM0132",
+      "IMD0033",
+      "IMD1113",
+      "EST0323",
+      "ECT3304",
+      "EST0062"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "DIM0120",
+      "IMD0030",
+      "DIM0176",
+      "DCA3303"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DCA3606",
+  "idSigaa": "55370"
+ },
+ {
+  "codigo": "DIM0614",
+  "nome": "PROGRAMAÇÃO DISTRIBUÍDA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD0040",
+      "DIM0116",
+      "DIM0176"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "IMD0043",
+      "DIM0438"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0444",
+    "DIM0502"
+   ]
+  },
+  "idSigaa": "55371"
+ },
+ {
+  "codigo": "DIM0616",
+  "nome": "SISTEMAS EMBARCADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "DIM0615",
+    "DIM0131",
+    "IMD0036"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0407",
+  "idSigaa": "55372"
+ },
+ {
+  "codigo": "ECT1564",
+  "nome": "GESTÃO ESTRATÉGICA",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "47074"
+ },
+ {
+  "codigo": "EST0323",
+  "nome": "ESTATISTICA APLICADA A ENGENHARIA I",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "MAT0311",
+      "MAT0005"
+     ]
+    },
+    "MAT0411"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "EST0314",
+    "EST0313",
+    "EST0317",
+    "EST0312",
+    "PRO1005",
+    "ECT1301",
+    "EST0311",
+    {
+     "op": "E",
+     "args": [
+      "EST0062",
+      "EST0115",
+      "EST0116"
+     ]
+    },
+    {
+     "op": "E",
+     "args": [
+      "EST0062",
+      "EST0067"
+     ]
+    },
+    "EST0167"
+   ]
+  },
+  "idSigaa": "23553"
+ },
+ {
+  "codigo": "FIS0311",
+  "nome": "MECANICA CLASSICA",
+  "ch": 90,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": {
+   "op": "OU",
+   "args": [
+    "MAT0023",
+    "MAT0311",
+    "MAT0228",
+    "MAT0058",
+    "MAT0318",
+    "MAT0345",
+    "MAT0340",
+    "PRO1001",
+    "MAT0022",
+    "MAT1509",
+    "MAT0411"
+   ]
+  },
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "FIS0001",
+      "FIS0002"
+     ]
+    },
+    "FIS0103",
+    "FIS0701",
+    "FIS0601",
+    "ECT1214",
+    "ECT2204",
+    "FIS0801",
+    "FIS1201"
+   ]
+  },
+  "idSigaa": "25561"
+ },
+ {
+  "codigo": "FIS0313",
+  "nome": "ONDAS E FISICA MODERNA",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "MAT0311",
+      "FIS0311",
+      "FIS0312"
+     ]
+    },
+    {
+     "raw": "( ( ( MAT0311 ) E ( FIS0311 ) E ( FIS0312 ) ) OU ( FIS0601 E ( MAT0345 OU MAT0228 ) OU ( FIS0317 ) OU ( FIS0311 ) OU ( MAT0311 ) ) )"
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "FIS0112",
+    "FIS0318",
+    "FIS0622",
+    "FIS0604",
+    "FIS0804"
+   ]
+  },
+  "idSigaa": "20033"
+ },
+ {
+  "codigo": "FIS0317",
+  "nome": "ELEMENTOS DE ELETRICIDADE E MAGNETISMO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "MAT0005",
+    "MAT0229",
+    "MAT0312",
+    {
+     "op": "E",
+     "args": [
+      "MAT0057",
+      "MAT0058"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "FIS0312",
+    "FIS0703",
+    "FIS0603"
+   ]
+  },
+  "idSigaa": "23465"
+ },
+ {
+  "codigo": "FPE0087",
+  "nome": "LÍNGUA BRASILEIRA DE SINAIS - LIBRAS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "EDU0087",
+    "EDE0200",
+    "LET0568"
+   ]
+  },
+  "idSigaa": "46256"
+ },
+ {
+  "codigo": "HIS0037",
+  "nome": "HISTORIA INDIGENA NO BRASIL",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "HST3503",
+  "idSigaa": "27733"
+ },
+ {
+  "codigo": "ICE1024",
+  "nome": "FUNDAMENTOS DE BIOINFORMÁTICA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DBG0037",
+    "DBF0112",
+    "DIM0420"
+   ]
+  },
+  "idSigaa": "51457"
+ },
+ {
+  "codigo": "ICE1047",
+  "nome": "FUNDAMENTOS DE GENÉTICA E EVOLUÇÃO",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69235"
+ },
+ {
+  "codigo": "IMD0011",
+  "nome": "CIRCUITOS LÓGICOS",
+  "ch": 90,
+  "tipo": "bloco",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52536",
+  "obs": "Página do SIGAA indisponível; requisitos não obtidos."
+ },
+ {
+  "codigo": "IMD0012",
+  "nome": "INTRODUÇÃO ÀS TÉCNICAS DE PROGRAMAÇÃO",
+  "ch": 90,
+  "tipo": "bloco",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD1004",
+    "IMD0019",
+    "DIM0123"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "IMD1012",
+  "idSigaa": "52650",
+  "obs": "Bloco: página do SIGAA indisponível; pré-requisitos copiados de IMD1012 (equivalente)."
+ },
+ {
+  "codigo": "IMD0017",
+  "nome": "PRÁTICAS DE LEITURA E ESCRITA EM PORTUGUÊS I",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0016",
+    "ECT1105",
+    "ECT2105"
+   ]
+  },
+  "idSigaa": "55019"
+ },
+ {
+  "codigo": "IMD0018",
+  "nome": "PRÁTICAS DE LEITURA EM INGLÊS",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0037",
+    "ECT1307",
+    "ECT2305"
+   ]
+  },
+  "idSigaa": "55020"
+ },
+ {
+  "codigo": "IMD0020",
+  "nome": "TECNOLOGIA DA INFORMAÇÃO E SOCIEDADE",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0015",
+    "ECT2106"
+   ]
+  },
+  "idSigaa": "55082"
+ },
+ {
+  "codigo": "IMD0024",
+  "nome": "CÁLCULO DIFERENCIAL E INTEGRAL I",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0019",
+    "IMD1001",
+    "IMD2001"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "MAT0311",
+    "MAT0318",
+    "MAT0345",
+    "MAT0228",
+    "MAT0004",
+    "MAT0340",
+    {
+     "op": "E",
+     "args": [
+      "MAT0057",
+      "MAT0058"
+     ]
+    },
+    "ECT1102",
+    "MAT0023"
+   ]
+  },
+  "idSigaa": "52662"
+ },
+ {
+  "codigo": "IMD0027",
+  "nome": "PRÁTICAS DE LEITURA E ESCRITA EM PORTUGUÊS II",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0017",
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0026",
+    "ECT1205",
+    "ECT2205"
+   ]
+  },
+  "idSigaa": "55021"
+ },
+ {
+  "codigo": "IMD0028",
+  "nome": "FUNDAMENTOS MATEMÁTICOS DA COMPUTAÇÃO I",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0019",
+    {
+     "op": "E",
+     "args": [
+      "IMD1001",
+      "IMD1002"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0013",
+    "DIM0400",
+    "DIM0115"
+   ]
+  },
+  "idSigaa": "55022"
+ },
+ {
+  "codigo": "IMD0029",
+  "nome": "ESTRUTURA DE DADOS BÁSICAS I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0012",
+    "DIM0118",
+    "IMD1012",
+    "DIM0133",
+    "DIM0151"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0110",
+    "IMD0022",
+    "DIM0119"
+   ]
+  },
+  "idSigaa": "55023"
+ },
+ {
+  "codigo": "IMD0030",
+  "nome": "LINGUAGEM DE PROGRAMAÇÃO I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0012",
+    "DIM0118",
+    "IMD1012",
+    "DIM0133",
+    "DIM0151"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0110",
+    "IMD0025",
+    "DIM0120",
+    "DIM0176"
+   ]
+  },
+  "idSigaa": "55024"
+ },
+ {
+  "codigo": "IMD0033",
+  "nome": "PROBABILIDADE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD0024",
+    {
+     "op": "OU",
+     "args": [
+      "IMD1002",
+      "IMD0019"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0132",
+    "EST0322",
+    {
+     "op": "E",
+     "args": [
+      "EST0032",
+      "EST0033"
+     ]
+    },
+    {
+     "op": "E",
+     "args": [
+      "DCT1305",
+      "BSI1305"
+     ]
+    },
+    "IMD1113"
+   ]
+  },
+  "idSigaa": "52664"
+ },
+ {
+  "codigo": "IMD0034",
+  "nome": "VETORES E GEOMETRIA ANALÍTICA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0019",
+    "IMD1001"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "ECT1112",
+      "ECT1211"
+     ]
+    },
+    "ECT2102",
+    "MAT0230"
+   ]
+  },
+  "idSigaa": "52665"
+ },
+ {
+  "codigo": "IMD0036",
+  "nome": "SISTEMAS OPERACIONAIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0021",
+    "IMD0041",
+    "IMD0121",
+    "DIM0127",
+    "DIM0431",
+    "DCA0104"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0432",
+    "DCA0108",
+    "DIM0615",
+    "IMD0042",
+    "DIM0131",
+    "DCA3505"
+   ]
+  },
+  "idSigaa": "52666"
+ },
+ {
+  "codigo": "IMD0038",
+  "nome": "FUNDAMENTOS MATEMÁTICOS DA COMPUTAÇÃO II",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0028",
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0450",
+    "IMD0023",
+    "DIM0121"
+   ]
+  },
+  "idSigaa": "55025"
+ },
+ {
+  "codigo": "IMD0039",
+  "nome": "ESTRUTURAS DE DADOS BÁSICAS II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0029",
+    "DIM0119"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0111",
+    "IMD0032",
+    "DIM0117"
+   ]
+  },
+  "idSigaa": "55026"
+ },
+ {
+  "codigo": "IMD0040",
+  "nome": "LINGUAGEM DE PROGRAMAÇÃO II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0030",
+    "DIM0120",
+    "DIM0176"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0111",
+    "IMD0035",
+    "DIM0116"
+   ]
+  },
+  "idSigaa": "55027"
+ },
+ {
+  "codigo": "IMD0043",
+  "nome": "REDES DE COMPUTADORES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0021",
+    "IMD0041",
+    "IMD0121",
+    "DCA0104"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "DIM0438",
+      "IMD0031"
+     ]
+    },
+    "DCA0113"
+   ]
+  },
+  "idSigaa": "55028"
+ },
+ {
+  "codigo": "IMD0044",
+  "nome": "PRÁTICAS DE LEITURA E ESCRITA EM INGLÊS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0018",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "56269"
+ },
+ {
+  "codigo": "IMD0102",
+  "nome": "TÓPICOS ESPECIAIS EM TECNOLOGIA DA INFORMAÇÃO III",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "59732"
+ },
+ {
+  "codigo": "IMD0103",
+  "nome": "TÓPICOS ESPECIAIS EM TECNOLOGIA DA INFORMAÇÃO IV",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "59733"
+ },
+ {
+  "codigo": "IMD0105",
+  "nome": "TÓPICOS ESPECIAIS EM TECNOLOGIA DA INFORMAÇÃO VI",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "59735"
+ },
+ {
+  "codigo": "IMD0106",
+  "nome": "TÓPICOS ESPECIAIS EM TECNOLOGIA DA INFORMAÇÃO VII",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "59736"
+ },
+ {
+  "codigo": "IMD0107",
+  "nome": "TÓPICOS ESPECIAIS EM TECNOLOGIA DA INFORMAÇÃO VIII",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "59737"
+ },
+ {
+  "codigo": "IMD0108",
+  "nome": "TÓPICOS ESPECIAIS EM TECNOLOGIA DA INFORMAÇÃO IX",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "59738"
+ },
+ {
+  "codigo": "IMD0112",
+  "nome": "PRÁTICAS DE LEITURA E ESCRITA EM PORTUGUÊS III",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "ECT1530",
+  "idSigaa": "70970"
+ },
+ {
+  "codigo": "IMD0120",
+  "nome": "CIRCUITOS LÓGICOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0121",
+    "DIM0127",
+    "DIM0431"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0109",
+    "DIM0128",
+    {
+     "op": "E",
+     "args": [
+      "DIM0402",
+      "DIM0403"
+     ]
+    },
+    "DCA0202",
+    "ELE0424",
+    "IMD0011"
+   ]
+  },
+  "idSigaa": "69692"
+ },
+ {
+  "codigo": "IMD0121",
+  "nome": "ARQUITETURA DE COMPUTADORES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD2005",
+    "IMD0012",
+    "DIM0118",
+    "IMD1012",
+    "DIM0133",
+    "DCA1202",
+    "DIM0151"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0058",
+    "DIM0431",
+    "DCA0104",
+    "DCA0404",
+    "IMD0041",
+    "IMD0021",
+    "DIM0127",
+    "DCA3404"
+   ]
+  },
+  "idSigaa": "66437"
+ },
+ {
+  "codigo": "IMD0122",
+  "nome": "ORGANIZAÇÃO DE COMPUTADORES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD0120",
+      "DIM0128"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "IMD0121",
+      "DIM0127"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0129",
+    "DIM0058",
+    "DIM0431",
+    "IMD0021"
+   ]
+  },
+  "idSigaa": "69693"
+ },
+ {
+  "codigo": "IMD0211",
+  "nome": "PROGRAMAÇÃO FUNCIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "65104"
+ },
+ {
+  "codigo": "IMD0212",
+  "nome": "INGLÊS NÍVEL BÁSICO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0018",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "68476"
+ },
+ {
+  "codigo": "IMD0230",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS EMBARCADOS A",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61102"
+ },
+ {
+  "codigo": "IMD0231",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS EMBARCADOS B",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61103"
+ },
+ {
+  "codigo": "IMD0232",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS EMBARCADOS C",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61104"
+ },
+ {
+  "codigo": "IMD0233",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS EMBARCADOS D",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61105"
+ },
+ {
+  "codigo": "IMD0234",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS EMBARCADOS E",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61106"
+ },
+ {
+  "codigo": "IMD0235",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS EMBARCADOS F",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61107"
+ },
+ {
+  "codigo": "IMD0236",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS EMBARCADOS G",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61108"
+ },
+ {
+  "codigo": "IMD0240",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS DE INFORMAÇÃO DE GESTÃO A",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61095"
+ },
+ {
+  "codigo": "IMD0241",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS DE INFORMAÇÃO DE GESTÃO B",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61096"
+ },
+ {
+  "codigo": "IMD0242",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS DE INFORMAÇÃO DE GESTÃO C",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61097"
+ },
+ {
+  "codigo": "IMD0243",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS DE INFORMAÇÃO DE GESTÃO D",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61098"
+ },
+ {
+  "codigo": "IMD0244",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS DE INFORMAÇÃO DE GESTÃO E",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61099"
+ },
+ {
+  "codigo": "IMD0245",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS DE INFORMAÇÃO DE GESTÃO F",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61100"
+ },
+ {
+  "codigo": "IMD0246",
+  "nome": "TÓPICOS ESPECIAIS EM SISTEMAS DE INFORMAÇÃO DE GESTÃO G",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61101"
+ },
+ {
+  "codigo": "IMD0250",
+  "nome": "TÓPICOS ESPECIAIS EM INFORMÁTICA EDUCACIONAL “A”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61083"
+ },
+ {
+  "codigo": "IMD0251",
+  "nome": "TÓPICOS ESPECIAIS EM INFORMÁTICA EDUCACIONAL “B”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61084"
+ },
+ {
+  "codigo": "IMD0252",
+  "nome": "TÓPICOS ESPECIAIS EM INFORMÁTICA EDUCACIONAL “C”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61085"
+ },
+ {
+  "codigo": "IMD0253",
+  "nome": "TÓPICOS ESPECIAIS EM INFORMÁTICA EDUCACIONAL “D”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61086"
+ },
+ {
+  "codigo": "IMD0254",
+  "nome": "TÓPICOS ESPECIAIS EM INFORMÁTICA EDUCACIONAL “E”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61087"
+ },
+ {
+  "codigo": "IMD0255",
+  "nome": "TÓPICOS ESPECIAIS EM INFORMÁTICA EDUCACIONAL “F”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61093"
+ },
+ {
+  "codigo": "IMD0260",
+  "nome": "TÓPICOS ESPECIAIS EM BIOINFORMÁTICA A",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61109"
+ },
+ {
+  "codigo": "IMD0261",
+  "nome": "TÓPICOS ESPECIAIS EM BIOINFORMÁTICA B",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61110"
+ },
+ {
+  "codigo": "IMD0262",
+  "nome": "TÓPICOS ESPECIAIS EM BIOINFORMÁTICA C",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61111"
+ },
+ {
+  "codigo": "IMD0263",
+  "nome": "TÓPICOS ESPECIAIS EM BIOINFORMÁTICA D",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61112"
+ },
+ {
+  "codigo": "IMD0264",
+  "nome": "TÓPICOS ESPECIAIS EM BIOINFORMÁTICA E",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61113"
+ },
+ {
+  "codigo": "IMD0265",
+  "nome": "TÓPICOS ESPECIAIS EM BIOINFORMÁTICA F",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61114"
+ },
+ {
+  "codigo": "IMD0266",
+  "nome": "TÓPICOS ESPECIAIS EM BIOINFORMÁTICA G",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61115"
+ },
+ {
+  "codigo": "IMD0270",
+  "nome": "TÓPICOS ESPECIAIS EM REDES DE COMPUTADORES A",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61116"
+ },
+ {
+  "codigo": "IMD0271",
+  "nome": "TÓPICOS ESPECIAIS EM REDES DE COMPUTADORES B",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61117"
+ },
+ {
+  "codigo": "IMD0272",
+  "nome": "TÓPICOS ESPECIAIS EM REDES DE COMPUTADORES C",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61118"
+ },
+ {
+  "codigo": "IMD0273",
+  "nome": "TÓPICOS ESPECIAIS EM REDES DE COMPUTADORES D",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61119"
+ },
+ {
+  "codigo": "IMD0274",
+  "nome": "TÓPICOS ESPECIAIS EM REDES DE COMPUTADORES E",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61120"
+ },
+ {
+  "codigo": "IMD0275",
+  "nome": "TÓPICOS ESPECIAIS EM REDES DE COMPUTADORES F",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61121"
+ },
+ {
+  "codigo": "IMD0276",
+  "nome": "TÓPICOS ESPECIAIS EM REDES DE COMPUTADORES G",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61122"
+ },
+ {
+  "codigo": "IMD0280",
+  "nome": "TÓPICOS ESPECIAIS EM PRODUÇÃO DE JOGOS DIGITAIS “A”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69606"
+ },
+ {
+  "codigo": "IMD0281",
+  "nome": "TÓPICOS ESPECIAIS EM PRODUÇÃO DE JOGOS DIGITAIS “B”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69607"
+ },
+ {
+  "codigo": "IMD0282",
+  "nome": "TÓPICOS ESPECIAIS EM PRODUÇÃO DE JOGOS DIGITAIS “C”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69608"
+ },
+ {
+  "codigo": "IMD0283",
+  "nome": "TÓPICOS ESPECIAIS EM PRODUÇÃO DE JOGOS DIGITAIS “D”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69609"
+ },
+ {
+  "codigo": "IMD0284",
+  "nome": "TÓPICOS ESPECIAIS EM PRODUÇÃO DE JOGOS DIGITAIS “E”",
+  "ch": 30,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69610"
+ },
+ {
+  "codigo": "IMD0285",
+  "nome": "TÓPICOS ESPECIAIS EM PRODUÇÃO DE JOGOS DIGITAIS “F”",
+  "ch": 30,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69611"
+ },
+ {
+  "codigo": "IMD0287",
+  "nome": "PROGRAMAÇÃO EM TEMPO REAL PARA IOT",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD1012",
+    "IMD0904"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81740"
+ },
+ {
+  "codigo": "IMD0288",
+  "nome": "APRENDIZADO DE MÁQUINA EMBARCADO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0902",
+    "IMD0904",
+    "DCA3706",
+    "DIM0616",
+    "DCA0444",
+    "ELE3717"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81739"
+ },
+ {
+  "codigo": "IMD0289",
+  "nome": "FUNDAMENTOS DE ELETRÔNICA PARA IOT",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81738"
+ },
+ {
+  "codigo": "IMD0290",
+  "nome": "TÓPICOS ESPECIAIS EM INTERNET DAS COISAS A",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69592"
+ },
+ {
+  "codigo": "IMD0291",
+  "nome": "TÓPICOS ESPECIAIS EM INTERNET DAS COISAS B",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69593"
+ },
+ {
+  "codigo": "IMD0292",
+  "nome": "TÓPICOS ESPECIAIS EM INTERNET DAS COISAS C",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69594"
+ },
+ {
+  "codigo": "IMD0293",
+  "nome": "TÓPICOS ESPECIAIS EM INTERNET DAS COISAS D",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69595"
+ },
+ {
+  "codigo": "IMD0294",
+  "nome": "TÓPICOS ESPECIAIS EM INTERNET DAS COISAS E",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69596"
+ },
+ {
+  "codigo": "IMD0295",
+  "nome": "TÓPICOS ESPECIAIS EM INTERNET DAS COISAS F",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69597"
+ },
+ {
+  "codigo": "IMD0296",
+  "nome": "PROJETO DE IOT",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0902",
+    "IMD0904"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81645"
+ },
+ {
+  "codigo": "IMD0297",
+  "nome": "CCNA1 - INTRODUCTION TO NETWORKS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81717"
+ },
+ {
+  "codigo": "IMD0298",
+  "nome": "CCNA2 - SWITCHING ROUTING, AND WIRELESS ESSENTIALS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0297",
+    "IMD0043"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81718"
+ },
+ {
+  "codigo": "IMD0299",
+  "nome": "CCNA3 - ENTERPRISE NETWORKING, SECURITY AND AUTOMATION",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": "IMD0298",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81719"
+ },
+ {
+  "codigo": "IMD0308",
+  "nome": "SISTEMAS EMBARCADOS DE TEMPO REAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD0036",
+      "IMD0042"
+     ]
+    },
+    "IMD0323"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52672"
+ },
+ {
+  "codigo": "IMD0309",
+  "nome": "INSTRUMENTAÇÃO ELETROELETRÔNICA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0320",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52673"
+ },
+ {
+  "codigo": "IMD0319",
+  "nome": "TEORIA DE CIRCUITOS ELÉTRICOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0024",
+    "ECT1113"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DCA0105",
+  "idSigaa": "55036"
+ },
+ {
+  "codigo": "IMD0320",
+  "nome": "CIRCUITOS ELETRÔNICOS",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0319",
+  "coRequisitos": null,
+  "equivalencias": "DCA0203",
+  "idSigaa": "55040"
+ },
+ {
+  "codigo": "IMD0321",
+  "nome": "PROJETOS BASEADOS EM MICROCONTROLADORES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0012",
+  "coRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0021",
+    "IMD0041"
+   ]
+  },
+  "equivalencias": "DCA0444",
+  "idSigaa": "55038"
+ },
+ {
+  "codigo": "IMD0322",
+  "nome": "SISTEMAS DIGITAIS RECONFIGURÁVEIS",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0011",
+  "coRequisitos": null,
+  "equivalencias": "DCA0119",
+  "idSigaa": "55039"
+ },
+ {
+  "codigo": "IMD0323",
+  "nome": "METODOLOGIAS DE PROJETOS EM SISTEMAS EMBARCADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55037"
+ },
+ {
+  "codigo": "IMD0325",
+  "nome": "INTRODUÇÃO A SISTEMAS DE CONTROLE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0034",
+    "IMD0319"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DCA0103",
+  "idSigaa": "55041"
+ },
+ {
+  "codigo": "IMD0326",
+  "nome": "PROCESSAMENTO DIGITAL DE SINAIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD0034",
+    "IMD0319"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DCA0453",
+    "DCA0423"
+   ]
+  },
+  "idSigaa": "55044"
+ },
+ {
+  "codigo": "IMD0328",
+  "nome": "TÉCNICAS DE PROTOTIPAÇÃO E MONTAGEM DE CIRCUITOS E SISTEMAS ELETRÔNICOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55043"
+ },
+ {
+  "codigo": "IMD0331",
+  "nome": "DESENVOLVIMENTO EM PLATAFORMAS EMBARCADAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55045"
+ },
+ {
+  "codigo": "IMD0333",
+  "nome": "PROJETO DE SOFTWARE E TESTES EM SISTEMAS EMBARCADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0323",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55047"
+ },
+ {
+  "codigo": "IMD0334",
+  "nome": "SENSORES INTELIGENTES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0330",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55048"
+ },
+ {
+  "codigo": "IMD0335",
+  "nome": "TÓPICOS ESPECIAIS I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55049"
+ },
+ {
+  "codigo": "IMD0336",
+  "nome": "TÓPICOS ESPECIAIS II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55050"
+ },
+ {
+  "codigo": "IMD0337",
+  "nome": "TI VERDE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55051"
+ },
+ {
+  "codigo": "IMD0401",
+  "nome": "BANCO DE DADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DIM0116",
+    "DCA1202",
+    "DIM0176",
+    "IMD2007"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0434",
+    "DIM0114",
+    "DCA3604",
+    "DCA0207"
+   ]
+  },
+  "idSigaa": "52790"
+ },
+ {
+  "codigo": "IMD0402",
+  "nome": "DESIGN DE SOFTWARE I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "IMD0423",
+  "idSigaa": "52680"
+ },
+ {
+  "codigo": "IMD0403",
+  "nome": "PROGRAMAÇÃO COM BANCO DE DADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0401",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52792"
+ },
+ {
+  "codigo": "IMD0404",
+  "nome": "DESENVOLVIMENTO DE SISTEMAS WEB I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0030",
+    "DCA1202"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0546",
+    "ECT3699"
+   ]
+  },
+  "idSigaa": "52789"
+ },
+ {
+  "codigo": "IMD0405",
+  "nome": "FUNDAMENTOS DE SISTEMAS DE INFORMAÇÃO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "ADM0058",
+  "idSigaa": "52685"
+ },
+ {
+  "codigo": "IMD0406",
+  "nome": "PROTOCOLO E SERVIÇOS DE INTERNET",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0043",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52682"
+ },
+ {
+  "codigo": "IMD0407",
+  "nome": "DESIGN DE SOFTWARE II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "DIM0504",
+  "idSigaa": "52683"
+ },
+ {
+  "codigo": "IMD0408",
+  "nome": "PROCESSOS DE SOFTWARE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": "IMD0407",
+  "equivalencias": "DIM0510",
+  "idSigaa": "52684"
+ },
+ {
+  "codigo": "IMD0409",
+  "nome": "DESENVOLVIMENTO DE SISTEMAS WEB II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": "IMD0404",
+  "equivalencias": "DIM0547",
+  "idSigaa": "52791"
+ },
+ {
+  "codigo": "IMD0410",
+  "nome": "PROGRAMAÇÃO CONCORRENTE E DISTRIBUÍDA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "IMD0032",
+      "IMD0031"
+     ]
+    },
+    {
+     "op": "E",
+     "args": [
+      "IMD0040",
+      "IMD0043",
+      {
+       "op": "OU",
+       "args": [
+        "IMD0042",
+        "IMD0036",
+        "DIM0615"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "DIM0542",
+      "DIM0502"
+     ]
+    },
+    {
+     "op": "E",
+     "args": [
+      "DIM0553",
+      "DIM0502"
+     ]
+    }
+   ]
+  },
+  "idSigaa": "52795"
+ },
+ {
+  "codigo": "IMD0411",
+  "nome": "INTRODUÇÃO À GOVERNANÇA E GESTÃO DE TI",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0405",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52681"
+ },
+ {
+  "codigo": "IMD0412",
+  "nome": "INTRODUÇÃO AO TESTE DE SOFTWARE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0035",
+    {
+     "op": "E",
+     "args": [
+      "IMD0040",
+      {
+       "op": "OU",
+       "args": [
+        "IMD0423",
+        "IMD0503"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0507",
+  "idSigaa": "52788"
+ },
+ {
+  "codigo": "IMD0413",
+  "nome": "DESENVOLVIMENTO PARA AMBIENTE DESKTOP",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0040",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52793"
+ },
+ {
+  "codigo": "IMD0414",
+  "nome": "SISTEMA DE INFORMAÇÃO DISTRIBUÍDO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0410",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52796"
+ },
+ {
+  "codigo": "IMD0415",
+  "nome": "GESTÃO DE INFRAESTRUTURA DE TI",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52686"
+ },
+ {
+  "codigo": "IMD0416",
+  "nome": "SEGURANÇA DA INFORMAÇÃO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0405",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52687"
+ },
+ {
+  "codigo": "IMD0417",
+  "nome": "GESTÃO DE PROJETOS DE SOFTWARE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0408",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52688"
+ },
+ {
+  "codigo": "IMD0419",
+  "nome": "COMPUTAÇÃO EM NUVEM",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55052"
+ },
+ {
+  "codigo": "IMD0420",
+  "nome": "TÓPICOS AVANÇADOS EM GOVERNANÇA DE TI",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0411",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55053"
+ },
+ {
+  "codigo": "IMD0421",
+  "nome": "GESTÃO DA MUDANÇA ORGANIZACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0405",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55054"
+ },
+ {
+  "codigo": "IMD0422",
+  "nome": "SISTEMAS DE INTELIGÊNCIA EMPRESARIAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0405",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55074"
+ },
+ {
+  "codigo": "IMD0423",
+  "nome": "DESIGN DE SOFTWARE I",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "E",
+     "args": [
+      "IMD0503",
+      "IMD0505"
+     ]
+    },
+    "IMD0402"
+   ]
+  },
+  "idSigaa": "55083"
+ },
+ {
+  "codigo": "IMD0424",
+  "nome": "SEGURANÇA NO DESENVOLVIMENTO DE SOFTWARE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0407",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "66443"
+ },
+ {
+  "codigo": "IMD0425",
+  "nome": "INFRAESTRUTURA WEB",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0404",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "66439"
+ },
+ {
+  "codigo": "IMD0500",
+  "nome": "INTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL PARA EDUCADORES",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "83030"
+ },
+ {
+  "codigo": "IMD0501",
+  "nome": "FUNDAMENTOS PEDAGÓGICOS PARA A INFORMÁTICA EDUCACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52689"
+ },
+ {
+  "codigo": "IMD0502",
+  "nome": "PROCESSO DE DESENVOLVIMENTO DE SOFTWARE EDUCACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "DIM0510",
+  "idSigaa": "52690"
+ },
+ {
+  "codigo": "IMD0503",
+  "nome": "LEVANTAMENTO E MODELAGEM DE REQUISITOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "DIM0511",
+  "idSigaa": "52691"
+ },
+ {
+  "codigo": "IMD0505",
+  "nome": "DESIGN DA INTERAÇÃO HUMANO-COMPUTADOR",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "DIM0508",
+  "idSigaa": "52693"
+ },
+ {
+  "codigo": "IMD0506",
+  "nome": "SISTEMAS COLABORATIVOS DE APOIO À APRENDIZAGEM",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52694"
+ },
+ {
+  "codigo": "IMD0509",
+  "nome": "DESENVOLVIMENTO PARA DISPOSITIVOS MÓVEIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DCA1202"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "ECT3697",
+    "ECT2525"
+   ]
+  },
+  "idSigaa": "52794"
+ },
+ {
+  "codigo": "IMD0510",
+  "nome": "ACESSIBILIDADE DIGITAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52697"
+ },
+ {
+  "codigo": "IMD0511",
+  "nome": "INTELIGÊNCIA ARTIFICIAL APLICADA À EDUCAÇÃO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52698"
+ },
+ {
+  "codigo": "IMD0512",
+  "nome": "AVALIAÇÃO DA INTERAÇÃO HUMANO-COMPUTADOR",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52699"
+ },
+ {
+  "codigo": "IMD0513",
+  "nome": "EMPREENDEDORISMO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "DIM0345",
+  "idSigaa": "52700"
+ },
+ {
+  "codigo": "IMD0515",
+  "nome": "TÓPICOS ESPECIAIS EM INFORMÁTICA EDUCACIONAL I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "52702"
+ },
+ {
+  "codigo": "IMD0517",
+  "nome": "FUNDAMENTOS PEDAGÓGICOS PARA A INFORMÁTICA EDUCACIONAL I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "IMD0501",
+  "idSigaa": "55055"
+ },
+ {
+  "codigo": "IMD0518",
+  "nome": "FUNDAMENTOS PEDAGÓGICOS PARA A INFORMÁTICA EDUCACIONAL II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55056"
+ },
+ {
+  "codigo": "IMD0519",
+  "nome": "APRENDIZAGEM BASEADA EM PROJETOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55057"
+ },
+ {
+  "codigo": "IMD0520",
+  "nome": "DESIGN INSTRUCIONAL PARA TI",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0518",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55058"
+ },
+ {
+  "codigo": "IMD0521",
+  "nome": "FUNDAMENTOS DE JOGOS DIGITAIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55059"
+ },
+ {
+  "codigo": "IMD0522",
+  "nome": "JOGOS DIGITAIS COMO FERRAMENTA PEDAGÓGICA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55060"
+ },
+ {
+  "codigo": "IMD0523",
+  "nome": "TECNOLOGIAS EDUCACIONAIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "IMD0507",
+  "idSigaa": "55084"
+ },
+ {
+  "codigo": "IMD0524",
+  "nome": "EDUCAÇÃO A DISTÂNCIA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "IMD0508",
+  "idSigaa": "55085"
+ },
+ {
+  "codigo": "IMD0525",
+  "nome": "ANÁLISE COMPUTACIONAL DA APRENDIZAGEM",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69599"
+ },
+ {
+  "codigo": "IMD0526",
+  "nome": "AVALIAÇÃO DE SOFTWARE EDUCACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69600"
+ },
+ {
+  "codigo": "IMD0527",
+  "nome": "INTRODUÇÃO À INTERAÇÃO HUMANO-COMPUTADOR",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72275"
+ },
+ {
+  "codigo": "IMD0530",
+  "nome": "SOFTWARE LIVRE, EDUCAÇÃO E CULTURA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "68479"
+ },
+ {
+  "codigo": "IMD0531",
+  "nome": "PRÁTICAS EDUCACIONAIS INOVADORAS COM TECNOLOGIAS DIGITAIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "68482"
+ },
+ {
+  "codigo": "IMD0532",
+  "nome": "MULTIMÍDIA EDUCACIONAL",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": null,
+  "obs": "Não encontrado na busca pública de graduação do SIGAA."
+ },
+ {
+  "codigo": "IMD0533",
+  "nome": "MÍDIA-EDUCAÇÃO",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": null,
+  "obs": "Não encontrado na busca pública de graduação do SIGAA."
+ },
+ {
+  "codigo": "IMD0534",
+  "nome": "ESTATÍSTICAS EDUCACIONAIS E INDICADORES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "76140"
+ },
+ {
+  "codigo": "IMD0601",
+  "nome": "BIOESTATÍSTICA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0033",
+    "ECT2207"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "EST0234",
+    "DBF0043"
+   ]
+  },
+  "idSigaa": "63936"
+ },
+ {
+  "codigo": "IMD0602",
+  "nome": "FERRAMENTAS PARA ANÁLISE DE SEQUÊNCIAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "ICE1024",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55061"
+ },
+ {
+  "codigo": "IMD0603",
+  "nome": "TECNOLOGIAS EM LARGA ESCALA I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "ICE1024",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "55062"
+ },
+ {
+  "codigo": "IMD0605",
+  "nome": "SEMINÁRIOS EM BIOINFORMÁTICA",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "66482"
+ },
+ {
+  "codigo": "IMD0607",
+  "nome": "MODELAGEM E SIMULAÇÃO COMPUTACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69601"
+ },
+ {
+  "codigo": "IMD0608",
+  "nome": "LABORATÓRIO DE MODELAGEM E SIMULAÇÃO COMPUTACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0607",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72204"
+ },
+ {
+  "codigo": "IMD0609",
+  "nome": "PROGRAMAÇÃO PARA BIOINFORMÁTICA",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD1012",
+    "ECT2203",
+    "BEZ0145",
+    "DIM0320",
+    "DBF0029",
+    "DEB1108",
+    "ECT2303",
+    "ECT2203",
+    "DBQ0052"
+   ]
+  },
+  "idSigaa": "76142"
+ },
+ {
+  "codigo": "IMD0610",
+  "nome": "MÉTODOS DE BIOINFORMÁTICA PARA ANÁLISE DE SEQUÊNCIAS BIOLÓGICAS",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": "ICE1024",
+  "coRequisitos": null,
+  "equivalencias": "IMD0602",
+  "idSigaa": "76143"
+ },
+ {
+  "codigo": "IMD0611",
+  "nome": "APRENDIZADO DE MÁQUINA EM BIOINFORMÁTICA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "76144"
+ },
+ {
+  "codigo": "IMD0701",
+  "nome": "ADMINISTRAÇÃO DE SISTEMAS OPERACIONAIS PARA REDES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61129"
+ },
+ {
+  "codigo": "IMD0702",
+  "nome": "SERVIÇOS DE REDE E TRANSPORTE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "62886"
+ },
+ {
+  "codigo": "IMD0703",
+  "nome": "SEGURANÇA DE REDES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "62887"
+ },
+ {
+  "codigo": "IMD0704",
+  "nome": "ADMINISTRAÇÃO DE SERVIÇOS DE REDES PARA INTERNET",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "62888"
+ },
+ {
+  "codigo": "IMD0707",
+  "nome": "TECNOLOGIAS DE COMUNICAÇÃO DE DADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0043",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "63932"
+ },
+ {
+  "codigo": "IMD0708",
+  "nome": "PROGRAMAÇÃO EM HARDWARE DE REDES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD0029",
+    "IMD0042",
+    "IMD0043"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "63933"
+ },
+ {
+  "codigo": "IMD0710",
+  "nome": "REDES DE PRÓXIMA GERAÇÃO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0707",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "70883"
+ },
+ {
+  "codigo": "IMD0711",
+  "nome": "REDES MÓVEIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD0702",
+    "IMD0707"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "70884"
+ },
+ {
+  "codigo": "IMD0712",
+  "nome": "GERÊNCIA DE REDES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0043",
+    "DCA0130"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "65101"
+ },
+ {
+  "codigo": "IMD0713",
+  "nome": "REDES MULTIMIDIA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0043",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69695"
+ },
+ {
+  "codigo": "IMD0718",
+  "nome": "FORENSE COMPUTACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0043",
+    "DCA0130",
+    "DIM0438"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69696"
+ },
+ {
+  "codigo": "IMD0725",
+  "nome": "DESENVOLVIMENTO DE PROJETOS DE REDES DE COMPUTADORES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "63934"
+ },
+ {
+  "codigo": "IMD0801",
+  "nome": "MECÂNICAS E BALANCEAMENTO DE JOGOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "65102"
+ },
+ {
+  "codigo": "IMD0802",
+  "nome": "DESIGN DE NÍVEIS DE JOGOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0801",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69602"
+ },
+ {
+  "codigo": "IMD0803",
+  "nome": "JOGOS SÉRIOS E SIMULAÇÕES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "68478"
+ },
+ {
+  "codigo": "IMD0811",
+  "nome": "MOTORES DE JOGOS DIGITAIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0030",
+    "DIM0110",
+    "IMD0025",
+    "DIM0120",
+    "DIM0176"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "66481"
+ },
+ {
+  "codigo": "IMD0812",
+  "nome": "JOGOS EM REDE MULTIUSUÁRIOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD0811",
+    {
+     "op": "OU",
+     "args": [
+      "IMD0043",
+      "DIM0438",
+      "IMD0031",
+      "DCA0113"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69603"
+ },
+ {
+  "codigo": "IMD0813",
+  "nome": "PROJETO INTEGRADO DE PRODUÇÃO DE JOGOS",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD0801",
+    "IMD0811"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69605"
+ },
+ {
+  "codigo": "IMD0814",
+  "nome": "INTELIGÊNCIA ARTIFICIAL PARA JOGOS II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "DIM0126",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69604"
+ },
+ {
+  "codigo": "IMD0821",
+  "nome": "TÉCNICAS AVANÇADAS PARA MOTORES DE JOGOS DIGITAIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD0811",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "68510"
+ },
+ {
+  "codigo": "IMD0822",
+  "nome": "PROJETO DE INOVAÇÃO TECNOLÓGICA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DCA1202"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "61132"
+ },
+ {
+  "codigo": "IMD0902",
+  "nome": "INTRODUÇÃO A INTERNET DAS COISAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69587"
+ },
+ {
+  "codigo": "IMD0903",
+  "nome": "DISPOSITIVOS PARA INTERNET DAS COISAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69588"
+ },
+ {
+  "codigo": "IMD0904",
+  "nome": "PLATAFORMAS DE HARDWARE PARA INTERNET DAS COISAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69586"
+ },
+ {
+  "codigo": "IMD0905",
+  "nome": "CIÊNCIA DE DADOS I",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD0033",
+      "ECT2207",
+      "EST0165"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "IMD0012",
+      "DCA1202",
+      "DIM0151"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "IMD1151",
+  "idSigaa": "68477"
+ },
+ {
+  "codigo": "IMD0907",
+  "nome": "TECNOLOGIAS DE COMUNICAÇÃO PARA INTERNET DAS COISAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69585"
+ },
+ {
+  "codigo": "IMD0908",
+  "nome": "COMPUTAÇÃO ELÁSTICA PARA INTERNET DAS COISAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69591"
+ },
+ {
+  "codigo": "IMD0910",
+  "nome": "SEGURANÇA E PRIVACIDADE EM INTERNET DAS COISAS",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69590"
+ },
+ {
+  "codigo": "IMD0911",
+  "nome": "APLICAÇÕES EM INTERNET DAS COISAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69589"
+ },
+ {
+  "codigo": "IMD0912",
+  "nome": "METODOLOGIA DE PROJETO DE IOT",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69598"
+ },
+ {
+  "codigo": "IMD0913",
+  "nome": "BLOCKCHAIN E APLICAÇÕES DESCENTRALIZADAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "76141"
+ },
+ {
+  "codigo": "IMD0920",
+  "nome": "TECNOLOGIA DA INFORMAÇÃO NA SAÚDE",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "65103"
+ },
+ {
+  "codigo": "IMD1001",
+  "nome": "MATEMÁTICA ELEMENTAR",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "IMD0019",
+  "idSigaa": "66441"
+ },
+ {
+  "codigo": "IMD1002",
+  "nome": "ANÁLISE COMBINATÓRIA",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0019",
+    "MAT3023",
+    "MAT0372"
+   ]
+  },
+  "idSigaa": "66436"
+ },
+ {
+  "codigo": "IMD1003",
+  "nome": "GEOMETRIA EUCLIDIANA",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0019",
+    "MAT1502",
+    "MAT0349",
+    "CEA0241",
+    "LMC0007"
+   ]
+  },
+  "idSigaa": "66438"
+ },
+ {
+  "codigo": "IMD1004",
+  "nome": "PENSAMENTO COMPUTACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "DIM0123",
+    "IMD0019",
+    "ECT3104"
+   ]
+  },
+  "idSigaa": "66440"
+ },
+ {
+  "codigo": "IMD1012",
+  "nome": "INTRODUÇÃO ÀS TÉCNICAS DE PROGRAMAÇÃO",
+  "ch": 90,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD1004",
+    "IMD0019",
+    "DIM0123"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0012",
+    "DIM0118",
+    "IMD1000",
+    "DIM0108",
+    "DIM0133",
+    "DIM0151"
+   ]
+  },
+  "idSigaa": "66444"
+ },
+ {
+  "codigo": "IMD1101",
+  "nome": "APRENDIZADO DE MÁQUINA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0033",
+    "IMD1113",
+    "EST0109",
+    "ECT3304",
+    "ECT2207"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "IMD1111",
+  "idSigaa": "69612"
+ },
+ {
+  "codigo": "IMD1102",
+  "nome": "OTIMIZAÇÃO HEURÍSTICA",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DCA3303",
+    "DCA1202"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0140",
+  "idSigaa": "69613"
+ },
+ {
+  "codigo": "IMD1103",
+  "nome": "APRENDIZADO POR REFORÇO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD1101",
+    {
+     "op": "E",
+     "args": [
+      "IMD3002",
+      "IMD3003"
+     ]
+    },
+    "DIM0416",
+    "ECT3694"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69614"
+ },
+ {
+  "codigo": "IMD1104",
+  "nome": "APRENDIZADO PROFUNDO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD1101",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69615"
+ },
+ {
+  "codigo": "IMD1105",
+  "nome": "METAHEURÍSTICAS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD0040",
+    "DCA3303",
+    "DCA1202"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69616"
+ },
+ {
+  "codigo": "IMD1106",
+  "nome": "CIÊNCIA DE DADOS II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69617"
+ },
+ {
+  "codigo": "IMD1107",
+  "nome": "PROCESSAMENTO DE LINGUAGEM NATURAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD1101",
+      {
+       "op": "E",
+       "args": [
+        "IMD3002",
+        "IMD3003"
+       ]
+      }
+     ]
+    },
+    "IMD1114"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0135",
+  "idSigaa": "69618"
+ },
+ {
+  "codigo": "IMD1108",
+  "nome": "VISÃO COMPUTACIONAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD1101",
+    {
+     "op": "E",
+     "args": [
+      "IMD3002",
+      "IMD3003"
+     ]
+    },
+    "DIM0416",
+    "ECT3694"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0141",
+  "idSigaa": "70885"
+ },
+ {
+  "codigo": "IMD1110",
+  "nome": "PROCESSAMENTO DIGITAL DE IMAGENS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD0034",
+    "IMD0030",
+    "IMD0029"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72205"
+ },
+ {
+  "codigo": "IMD1112",
+  "nome": "ÉTICA E DADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72711"
+ },
+ {
+  "codigo": "IMD1113",
+  "nome": "PROBABILIDADE E INFERÊNCIA",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD0024",
+    {
+     "op": "OU",
+     "args": [
+      "IMD2002",
+      "IMD1002",
+      "IMD0019"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0033",
+    {
+     "op": "E",
+     "args": [
+      "EST0165",
+      "EST0166"
+     ]
+    }
+   ]
+  },
+  "idSigaa": "72712"
+ },
+ {
+  "codigo": "IMD1114",
+  "nome": "APRENDIZADO PROFUNDO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD1101",
+    {
+     "op": "E",
+     "args": [
+      "IMD3002",
+      "IMD3003"
+     ]
+    },
+    "DIM0416",
+    "ECT3694"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "DIM0446",
+  "idSigaa": "72713"
+ },
+ {
+  "codigo": "IMD1115",
+  "nome": "PROCESSAMENTO DIGITAL DE IMAGENS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD1101",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72714"
+ },
+ {
+  "codigo": "IMD1116",
+  "nome": "COMPUTAÇÃO DE ALTO DESEMPENHO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD0121",
+    "IMD0036"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72715"
+ },
+ {
+  "codigo": "IMD1117",
+  "nome": "ÁLGEBRA COMPUTACIONAL",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72716"
+ },
+ {
+  "codigo": "IMD1120",
+  "nome": "TÓPICOS ESPECIAIS EM CIÊNCIA DE DADOS “A”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69619"
+ },
+ {
+  "codigo": "IMD1121",
+  "nome": "TÓPICOS ESPECIAIS EM CIÊNCIA DE DADOS “B”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69620"
+ },
+ {
+  "codigo": "IMD1122",
+  "nome": "TÓPICOS ESPECIAIS EM CIÊNCIA DE DADOS “C”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69621"
+ },
+ {
+  "codigo": "IMD1123",
+  "nome": "TÓPICOS ESPECIAIS EM CIÊNCIA DE DADOS “D”",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69622"
+ },
+ {
+  "codigo": "IMD1124",
+  "nome": "TÓPICOS ESPECIAIS EM CIÊNCIA DE DADOS “E”",
+  "ch": 30,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69623"
+ },
+ {
+  "codigo": "IMD1125",
+  "nome": "TÓPICOS ESPECIAIS EM CIÊNCIA DE DADOS “F”",
+  "ch": 30,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "69624"
+ },
+ {
+  "codigo": "IMD1130",
+  "nome": "BANCOS DE DADOS NOSQL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "70926"
+ },
+ {
+  "codigo": "IMD1131",
+  "nome": "PROJETO DE ANÁLISE DE DADOS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": "IMD1151",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81761"
+ },
+ {
+  "codigo": "IMD1132",
+  "nome": "INTELIGÊNCIA DE NEGÓCIOS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81762"
+ },
+ {
+  "codigo": "IMD1133",
+  "nome": "APRENDIZADO DE MÁQUINA APLICADO AO MERCADO FINANCEIRO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD1101",
+    "IMD3002",
+    "DIM0416"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "81763"
+ },
+ {
+  "codigo": "IMD1151",
+  "nome": "CIÊNCIA DE DADOS",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "IMD0905",
+  "idSigaa": "72707"
+ },
+ {
+  "codigo": "IMD1152",
+  "nome": "COLETA E RASPAGEM DE DADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD1004",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72708"
+ },
+ {
+  "codigo": "IMD1153",
+  "nome": "ANÁLISE VISUAL DE DADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72709"
+ },
+ {
+  "codigo": "IMD1154",
+  "nome": "MODELAGEM ESTATÍSTICA DE DADOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD1113",
+    "EST0166"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72717"
+ },
+ {
+  "codigo": "IMD1155",
+  "nome": "ANÁLISE DE REDES",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72710"
+ },
+ {
+  "codigo": "IMD1202",
+  "nome": "O MUNDO DA TECNOLOGIAS DA INFORMAÇÃO: ONTEM, HOJE E AMANHÃ",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72272"
+ },
+ {
+  "codigo": "IMD1203",
+  "nome": "INTERDISCIPLINARIDADE E TRANSVERSALIDADE EM TECNOLOGIA DA INFORMAÇÃO",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72273"
+ },
+ {
+  "codigo": "IMD1204",
+  "nome": "PESQUISA, INOVAÇÃO E EMPREENDEDORISMO EM TECNOLOGIA DA INFORMAÇÃO",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72274"
+ },
+ {
+  "codigo": "IMD1219",
+  "nome": "VIVENCIA NO ENSINO SUPERIOR",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "ECT3108",
+  "idSigaa": "81385"
+ },
+ {
+  "codigo": "IMD1301",
+  "nome": "EMPREENDEDORISMO E FORMAÇÃO EMPREENDEDORA",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "E",
+   "args": [
+    "IMD0513",
+    "ECT1553"
+   ]
+  },
+  "idSigaa": "72722"
+ },
+ {
+  "codigo": "IMD1302",
+  "nome": "PROCESSO CRIATIVO",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72718"
+ },
+ {
+  "codigo": "IMD1303",
+  "nome": "ESTUDOS DE MERCADO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72719"
+ },
+ {
+  "codigo": "IMD1304",
+  "nome": "BRANDING",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": "IMD1303",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72720"
+ },
+ {
+  "codigo": "IMD1305",
+  "nome": "GESTÃO E INOVAÇÃO E ATRAÇÃO DE CAPITAL",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72724"
+ },
+ {
+  "codigo": "IMD1306",
+  "nome": "GESTÃO DE PROJETOS E METODOLOGIAS ÁGEIS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72721"
+ },
+ {
+  "codigo": "IMD1307",
+  "nome": "LANÇAMENTO DE STARTUPS I",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "IMD0822",
+    "IMD1316",
+    "ECT2601"
+   ]
+  },
+  "idSigaa": "72723"
+ },
+ {
+  "codigo": "IMD1308",
+  "nome": "LANÇAMENTO DE STARTUPS II",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD1307",
+    "IMD1316"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": "ECT2602",
+  "idSigaa": "72725"
+ },
+ {
+  "codigo": "IMD1309",
+  "nome": "TRANSFORMAÇÃO DIGITAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72726"
+ },
+ {
+  "codigo": "IMD1310",
+  "nome": "TÓPICOS ESPECIAIS EM INOVAÇÃO E EMPREENDEDORISMO A",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72727"
+ },
+ {
+  "codigo": "IMD1311",
+  "nome": "TÓPICOS ESPECIAIS EM INOVAÇÃO E EMPREENDEDORISMO B",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72728"
+ },
+ {
+  "codigo": "IMD1312",
+  "nome": "TÓPICOS ESPECIAIS EM INOVAÇÃO E EMPREENDEDORISMO C",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72729"
+ },
+ {
+  "codigo": "IMD1313",
+  "nome": "TÓPICOS ESPECIAIS EM INOVAÇÃO E EMPREENDEDORISMO D",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72730"
+ },
+ {
+  "codigo": "IMD1314",
+  "nome": "TÓPICOS ESPECIAIS EM INOVAÇÃO E EMPREENDEDORISMO E",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72731"
+ },
+ {
+  "codigo": "IMD1315",
+  "nome": "TÓPICOS ESPECIAIS EM INOVAÇÃO E EMPREENDEDORISMO F",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "72732"
+ },
+ {
+  "codigo": "IMD1317",
+  "nome": "MARKETING DIGITAL",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "76136"
+ },
+ {
+  "codigo": "IMD1318",
+  "nome": "SISTEMA DE DESENVOLVIMENTO DE PRODUTOS",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "76133"
+ },
+ {
+  "codigo": "IMD1319",
+  "nome": "GESTÃO DE DESENVOLVIMENTO DE SERVIÇOS",
+  "ch": 30,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "76134"
+ },
+ {
+  "codigo": "IMD1320",
+  "nome": "PROCESSO CRIATIVO",
+  "ch": 60,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "76135"
+ },
+ {
+  "codigo": "IMD1321",
+  "nome": "PROTEÇÃO INTELECTUAL",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": "ECT2611",
+  "idSigaa": "81404"
+ },
+ {
+  "codigo": "IMD3001",
+  "nome": "INTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": "IMD2008",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "80356"
+ },
+ {
+  "codigo": "IMD3002",
+  "nome": "APRENDIZADO DE MÁQUINA SUPERVISIONADO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": "IMD1113",
+  "coRequisitos": null,
+  "equivalencias": "ECT3694",
+  "idSigaa": "80357"
+ },
+ {
+  "codigo": "IMD3003",
+  "nome": "APRENDIZADO DE MÁQUINA NÃO-SUPERVISIONADO",
+  "ch": 30,
+  "tipo": "disciplina",
+  "preRequisitos": "IMD1113",
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "80358"
+ },
+ {
+  "codigo": "IMD3004",
+  "nome": "IA GENERATIVA",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "IMD1101",
+      {
+       "op": "E",
+       "args": [
+        "IMD3002",
+        "IMD3003"
+       ]
+      },
+      "DIM0416",
+      "ECT3694"
+     ]
+    },
+    {
+     "op": "OU",
+     "args": [
+      "IMD1114",
+      "DIM0446",
+      "ECT3695"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "80359"
+ },
+ {
+  "codigo": "IMD3005",
+  "nome": "MLOPS",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "IMD1101",
+    {
+     "op": "E",
+     "args": [
+      "IMD3002",
+      "IMD3003"
+     ]
+    }
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "80360"
+ },
+ {
+  "codigo": "IMD3011",
+  "nome": "DATACENTRIC AI",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "E",
+   "args": [
+    "IMD1107",
+    "IMD1114"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "80395"
+ },
+ {
+  "codigo": "ITE0001",
+  "nome": "FUNDAMENTOS DAS TECNOLOGIAS EDUCACIONAIS",
+  "ch": 45,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": null,
+  "obs": "Não encontrado na busca pública de graduação do SIGAA."
+ },
+ {
+  "codigo": "ITE0002",
+  "nome": "METODOLOGIAS INOVADORAS DE ENSINO E APRENDIZAGEM",
+  "ch": 45,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": null,
+  "obs": "Não encontrado na busca pública de graduação do SIGAA."
+ },
+ {
+  "codigo": "ITE0004",
+  "nome": "RACIOCÍNIO LÓGICO E RESOLUÇÃO DE PROBLEMAS",
+  "ch": 45,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": null,
+  "obs": "Não encontrado na busca pública de graduação do SIGAA."
+ },
+ {
+  "codigo": "LEM2020",
+  "nome": "INGLÊS PARA FINS ACADÊMICOS I",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "LET0029",
+    "LET0040"
+   ]
+  },
+  "idSigaa": "42066"
+ },
+ {
+  "codigo": "LEM2021",
+  "nome": "INGLÊS PARA FINS ACADÊMICOS II",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": "LEM2020",
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "LET0030",
+    "LET0041"
+   ]
+  },
+  "idSigaa": "42067"
+ },
+ {
+  "codigo": "LET0508",
+  "nome": "HISTÓRIA E CULTURA AFRO-BRASILEIRA E INDÍGENA",
+  "ch": 100,
+  "tipo": "módulo",
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "53193"
+ },
+ {
+  "codigo": "MAT0309",
+  "nome": "ALGEBRA LINEAR PARA COMPUTAÇÃO",
+  "ch": 60,
+  "tipo": "disciplina",
+  "preRequisitos": "IMD0034",
+  "coRequisitos": null,
+  "equivalencias": "MAT0421",
+  "idSigaa": "55325"
+ },
+ {
+  "codigo": "MAT0312",
+  "nome": "MATEMATICA PARA ENGENHARIA II",
+  "ch": 90,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "MAT0228",
+      "MAT0311",
+      "MAT0318"
+     ]
+    },
+    {
+     "op": "E",
+     "args": [
+      "MAT0057",
+      "MAT0058"
+     ]
+    },
+    "MAT0345",
+    "MAT0340",
+    "IMD0024"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    "MAT0005",
+    "MAT0202",
+    "MAT0321",
+    "MAT0229",
+    {
+     "op": "E",
+     "args": [
+      "MAT0059",
+      "MAT0060"
+     ]
+    },
+    "MAT0346",
+    "MAT0341",
+    "ECT1202",
+    "ECT1212",
+    "MAT0413",
+    "MAT0412"
+   ]
+  },
+  "idSigaa": "23538"
+ },
+ {
+  "codigo": "MAT0314",
+  "nome": "MATEMATICA PARA ENGENHARIA III",
+  "ch": 90,
+  "tipo": "disciplina",
+  "preRequisitos": {
+   "op": "OU",
+   "args": [
+    "MAT0312",
+    "MAT0031"
+   ]
+  },
+  "coRequisitos": null,
+  "equivalencias": {
+   "op": "OU",
+   "args": [
+    {
+     "op": "OU",
+     "args": [
+      "MAT0061",
+      "MAT0049"
+     ]
+    },
+    "DCA0429",
+    "MAT0342",
+    "MAT0347",
+    "ELE0581",
+    {
+     "op": "OU",
+     "args": [
+      "PRO1002",
+      "MAT0024"
+     ]
+    },
+    "MAT0232",
+    "MAT0415"
+   ]
+  },
+  "idSigaa": "23557"
+ },
+ {
+  "codigo": "MUS5000",
+  "nome": "ÁUDIO E TRILHAS SONORAS PARA JOGOS",
+  "ch": 60,
+  "tipo": null,
+  "preRequisitos": null,
+  "coRequisitos": null,
+  "equivalencias": null,
+  "idSigaa": "59854"
+ }
+]
