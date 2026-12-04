@@ -73,7 +73,7 @@ São 10 épicos, somando cerca de 18 dias-pessoa. Com 4 a 5 pessoas em 4 dias (1
 
 ## Status da implementação
 
-Atualizado em 04/12/2026. Os 10 épicos estão implementados na `main`. Falta só publicar na Vercel e rodar o roteiro na URL publicada.
+Atualizado em 04/12/2026. **Roadmap concluído:** os 10 épicos estão implementados na `main` e o protótipo está publicado em https://bti-plus-prototype.vercel.app.
 
 | Épico | Status | Commit | Como foi verificado |
 | --- | --- | --- | --- |
@@ -86,14 +86,15 @@ Atualizado em 04/12/2026. Os 10 épicos estão implementados na `main`. Falta s�
 | E7 Caminho de foco | Concluído | `3376993` | `e2e/e7.spec.js` e `e10-pronto.spec.js`: troca de ênfase e certificados muda painel e planejamento; comparação IA × Ciência de Dados |
 | E8 Planejamento de semestres | Concluído | `c8df44b` | `e2e/e8.spec.js`: inclusão inválida bloqueada, limite de carga, aviso de dependentes, plano até o fim do curso, persistência |
 | E9 Administração da matriz | Concluído | `f5a335d` | `e2e/e9.spec.js`: edição, inclusão, arquivamento, bloqueio de ciclo e limite refletidos no aluno |
-| E10 Polimento e apresentação | Concluído, exceto a publicação | `66a1f1f` | `e10-auditoria.spec.js` (todas as telas, desktop e celular, axe sem violações); `e10-roteiro.spec.js` passa contra a build de produção local |
+| E10 Polimento e apresentação | Concluído | `66a1f1f` | `e10-auditoria.spec.js` (todas as telas, desktop e celular, axe sem violações); `e10-roteiro.spec.js` passa na build de produção local e **na versão publicada** (`npm run test:publicado`) |
 
-**Resultado final:** `npm run build` ok, 61 testes Playwright passando juntos e o roteiro de ponta a ponta passando em `vite preview`.
+**Resultado final:** `npm run build` ok, 61 testes Playwright passando juntos e o roteiro de ponta a ponta passando em `vite preview` e em https://bti-plus-prototype.vercel.app.
 
-**Pendente:**
+**Publicação e pendências:**
 
-- [ ] Publicar na Vercel. A CLI desta máquina não está autenticada: importar `silveira24/BTIPlus-Prototype` no painel da Vercel ou rodar `npx vercel login` e depois `npx vercel --prod`.
-- [ ] Rodar o roteiro na URL publicada e ensaiar a apresentação ([Roteiro de demonstração](Roteiro%20de%20demonstração.md)).
+- [x] Publicar na Vercel: https://bti-plus-prototype.vercel.app
+- [x] Rodar o roteiro na URL publicada (`npm run test:publicado`).
+- [ ] Ensaiar a apresentação com o [Roteiro de demonstração](Roteiro%20de%20demonstração.md).
 
 **Decisões tomadas na implementação:**
 

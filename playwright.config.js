@@ -6,7 +6,10 @@ import { defineConfig, devices } from '@playwright/test'
 // - PREVIEW=1 npx playwright test           → build de produção (npm run build + vite preview na porta 4173),
 //   só com o roteiro de demonstração (e10-roteiro), como na versão publicada. As outras specs importam
 //   módulos de /src no navegador, o que só existe no servidor de desenvolvimento.
-const PREVIEW = Boolean(process.env.PREVIEW)
+// - BASE_URL=https://bti-plus-prototype.vercel.app npx playwright test → roteiro contra a versão publicada
+//   (sem servidor local).
+const BASE_URL = process.env.BASE_URL
+const PREVIEW = Boolean(process.env.PREVIEW) || Boolean(BASE_URL)
 const PORT = Number(process.env.PORT || (PREVIEW ? 4173 : 5173))
 const COMANDO = PREVIEW
   ? `npm run build && npx vite preview --port ${PORT} --strictPort`
@@ -15,21 +18,21 @@ const COMANDO = PREVIEW
 export default defineConfig({
   testDir: './e2e',
   testMatch: PREVIEW ? /e10-roteiro\.spec\.js$/ : /.*\.spec\.js$/,
-  outputDir: `test-results/${PREVIEW ? 'preview' : PORT}`,
+  outputDir: `test-results/${BASE_URL ? 'publicado' : PREVIEW ? 'preview' : PORT}`,
   fullyParallel: false,
   workers: 1,
   retries: 0,
   reporter: [['list']],
   use: {
-    baseURL: `http://localhost:${PORT}`,
+    baseURL: BASE_URL || `http://localhost:${PORT}`,
     locale: 'pt-BR',
     viewport: { width: 1440, height: 900 },
     trace: 'retain-on-failure',
     // Falha rápido em vez de esperar o tempo total do teste quando um elemento não aparece
     actionTimeout: 15_000,
   },
-  projects: [{ name: PREVIEW ? 'producao' : 'chromium', use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 } } }],
-  webServer: {
+  projects: [{ name: BASE_URL ? 'publicado' : PREVIEW ? 'producao' : 'chromium', use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 } } }],
+  webServer: BASE_URL ? undefined : {
     command: COMANDO,
     url: `http://localhost:${PORT}`,
     // Na build de produção sempre sobe um servidor novo (garante que a build testada é a atual)

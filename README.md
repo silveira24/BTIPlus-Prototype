@@ -81,6 +81,8 @@ docs/                             roadmap, arquitetura, roteiro e dados
 
 ## Publicar na Vercel
 
+**Versão publicada:** https://bti-plus-prototype.vercel.app (cada push na `main` publica de novo). Para conferir o roteiro nela: `npm run test:publicado`.
+
 O projeto já está configurado (`vercel.json`): framework Vite, `npm run build`, saída em `dist/` e reescrita de todas as rotas para `index.html` (o React Router cuida delas, então recarregar `/planejamento` funciona).
 
 **Opção 1: pelo painel da Vercel (recomendada).** Em [vercel.com/new](https://vercel.com/new), importe o repositório GitHub `silveira24/BTIPlus-Prototype` e clique em **Deploy** sem mudar nada. Cada push na branch `main` publica de novo; cada pull request ganha uma prévia.

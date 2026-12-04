@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test:e2e": "playwright test",
     "test:roteiro": "PREVIEW=1 playwright test",
-    "validar-dados": "node scripts/validar-dados.mjs"
+    "validar-dados": "node scripts/validar-dados.mjs",
+    "test:publicado": "BASE_URL=https://bti-plus-prototype.vercel.app playwright test"
   },
   "dependencies": {
     "@xyflow/react": "^13.0.3",
