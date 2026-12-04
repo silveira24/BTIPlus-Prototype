@@ -224,7 +224,7 @@ function Conteudo({ modo, codigo, matrizId, aoFechar, aoSalvar }) {
       {/* Rodapé fixo: o erro de salvamento (ex.: ciclo) fica sempre visível junto do botão */}
       <div className="sticky bottom-0 flex flex-col gap-3 border-t border-border bg-card px-6 py-4">
         {erroSalvar && (
-          <div role="alert" data-testid="erro-salvar" className="flex items-start gap-3 rounded-lg bg-destructive px-4 py-3 text-white">
+          <div role="alert" data-testid="erro-salvar" className="flex items-start gap-3 rounded-lg bg-destructive px-4 py-3 text-primary-foreground">
             {erroSalvar.ciclo ? (
               <RefreshCcw className="mt-0.5 size-5 shrink-0" aria-hidden="true" />
             ) : (

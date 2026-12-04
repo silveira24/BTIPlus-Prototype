@@ -203,7 +203,7 @@ function BotaoEscolher({ caminho, nome, aluno, onEscolher }) {
     caminho.tipo === 'enfase' ? aluno.matrizId === caminho.id : (aluno.certificados || []).includes(caminho.id)
   if (escolhido)
     return (
-      <span className="inline-flex min-h-10 items-center gap-1.5 text-[15px] leading-6 font-medium text-status-aprovada">
+      <span className="inline-flex min-h-10 max-md:min-h-11 items-center gap-1.5 text-[15px] leading-6 font-medium text-status-aprovada">
         <Check className="size-4" aria-hidden="true" />
         {caminho.tipo === 'enfase' ? 'Sua ênfase' : 'Você segue este certificado'}
       </span>

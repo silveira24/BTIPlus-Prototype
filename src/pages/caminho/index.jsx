@@ -1,7 +1,7 @@
 // Caminho de foco (E7 · UC 07, UC 08): ênfase, certificados do PES e comparação lado a lado.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { CircleCheck, Columns3, Minus, Plus, X } from 'lucide-react'
-import { DetalheDisciplina, PageHeader } from '@/components/common'
+import { AvisoSemHistorico, DetalheDisciplina, PageHeader } from '@/components/common'
 import { Button } from '@/components/ui/button'
 import { useAlunoAtivo, useStore } from '@/store'
 import { formatarCH } from '@/lib/format'
@@ -102,6 +102,10 @@ export default function CaminhoPage() {
         titulo="Caminho de foco"
         descricao="Escolha sua ênfase e os certificados do PES que quer seguir. Marque duas ou mais opções para compará-las lado a lado."
       />
+
+      {!aluno.historico?.length && (
+        <AvisoSemHistorico mensagem="Você ainda não enviou o histórico: o progresso de cada caminho aparece depois do envio." />
+      )}
 
       <div aria-live="polite" className="empty:hidden" data-testid="aviso-caminho">
         {aviso && (

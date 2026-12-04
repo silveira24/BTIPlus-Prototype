@@ -72,7 +72,7 @@ test('Bruno monta dois semestres com validação de requisitos, limite de CH e a
   await capturar(page, 'e8-bruno-dois-semestres')
 
   // Volta o alvo para 2027.1 e enche até perto do limite (450h)
-  await page.getByRole('button', { name: 'Semestre 2027.1: escolher como semestre-alvo' }).click()
+  await page.getByRole('button', { name: 'Semestre 2027.1 Escolher como alvo' }).click()
   await expect(semestre(page, '2027.1')).toHaveAttribute('data-alvo', 'true')
   for (const c of ['DIM0508', 'DIM0138', 'DIM0549', 'DIM0547', 'DIM0511', 'DIM0548']) {
     await adicionar(page, c, '2027.1')
@@ -149,7 +149,7 @@ test('mover entre semestres pelo menu e desfazer a remoção', async ({ page }) 
   await expect(cartao(page, '2027.2', 'DIM0614')).toBeVisible()
 
   // Arrastar da lista para a coluna também inclui (alternativa ao botão +)
-  await page.getByRole('button', { name: 'Semestre 2027.2: escolher como semestre-alvo' }).click()
+  await page.getByRole('button', { name: 'Semestre 2027.2 Escolher como alvo' }).click()
   const item = page.getByTestId('lista-disponiveis').locator('[data-slot="item-disponivel"][data-codigo="DIM0508"]')
   await item.dragTo(semestre(page, '2027.1'))
   await expect(cartao(page, '2027.1', 'DIM0508')).toBeVisible()

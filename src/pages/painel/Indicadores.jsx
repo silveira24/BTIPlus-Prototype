@@ -129,7 +129,7 @@ export function CargaHoraria({ progresso, enfase, certificados, matrizId }) {
           </h2>
           <Link
             to="/caminho"
-            className="inline-flex h-10 items-center gap-0.5 rounded-md px-2 text-[13px] leading-5 font-medium text-imd-blue-dark hover:underline focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:outline-none"
+            className="inline-flex h-10 max-md:h-11 items-center gap-0.5 rounded-md px-2 text-[13px] leading-5 font-medium text-imd-blue-dark hover:underline focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:outline-none"
           >
             {temCaminho ? 'Alterar' : 'Escolher'}
             <ChevronRight className="size-4" aria-hidden="true" />

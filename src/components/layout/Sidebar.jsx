@@ -55,7 +55,7 @@ export default function Sidebar({ navegacao = [], aoNavegar, className }) {
       </nav>
 
       <div className="shrink-0 border-t border-border px-3 py-3">
-        <RestaurarDadosDialog className="h-auto min-h-10 w-full justify-start py-2 text-left whitespace-normal text-muted-foreground hover:text-imd-blue-dark" />
+        <RestaurarDadosDialog className="h-auto min-h-10 max-md:min-h-11 w-full justify-start py-2 text-left whitespace-normal text-muted-foreground hover:text-imd-blue-dark" />
         <p className="px-3 pt-1 text-xs leading-5 text-muted-foreground">Protótipo acadêmico · dados fictícios</p>
       </div>
     </div>

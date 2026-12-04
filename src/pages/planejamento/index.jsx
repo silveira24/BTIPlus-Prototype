@@ -3,9 +3,8 @@
 // botões (e por arrastar e soltar), com validação de pré/co-requisitos e do limite de CH.
 // Regras em ./regras.js; ações da store em src/store/slices/planejamento.js.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { CalendarPlus, CircleAlert, CircleCheck, Clock, FileUp, Info, Plus, Sparkles, TriangleAlert, Undo2, X } from 'lucide-react'
-import { DetalheDisciplina, PageHeader } from '@/components/common'
+import { CalendarPlus, CircleAlert, CircleCheck, Clock, Info, Plus, Sparkles, TriangleAlert, Undo2, X } from 'lucide-react'
+import { AvisoSemHistorico, DetalheDisciplina, PageHeader } from '@/components/common'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { cn } from '@/lib/utils'
@@ -201,15 +200,7 @@ export default function PlanejamentoPage() {
       />
 
       {!aluno.historico?.length && (
-        <div className="flex flex-col gap-2 rounded-lg border border-imd-blue/30 bg-imd-blue-50 px-4 py-3 text-imd-blue sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-[15px] leading-6">Você ainda não enviou o histórico: o plano considera que nenhuma disciplina foi cursada.</p>
-          <Button asChild variant="outline" className="h-10 shrink-0">
-            <Link to="/historico">
-              <FileUp aria-hidden="true" />
-              Enviar histórico
-            </Link>
-          </Button>
-        </div>
+        <AvisoSemHistorico mensagem="Você ainda não enviou o histórico: o plano considera que nenhuma disciplina foi cursada." />
       )}
 
       <ResumoPlano
@@ -237,7 +228,7 @@ export default function PlanejamentoPage() {
               onClick={() => setAba(id)}
               className={cn(
                 'min-h-11 rounded-md px-3 text-[15px] leading-6 font-medium transition-colors focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none',
-                aba === id ? 'bg-card text-imd-blue shadow-sm' : 'text-muted-foreground',
+                aba === id ? 'bg-card text-imd-blue shadow-sm' : 'text-foreground hover:text-imd-blue-dark',
               )}
             >
               {rotulo}
@@ -268,9 +259,11 @@ export default function PlanejamentoPage() {
                         key={c}
                         type="button"
                         onClick={() => abrir(c)}
-                        className="rounded-full bg-status-andamento-bg px-2 font-mono text-[12px] leading-5 font-medium text-white focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none"
+                        className="group inline-flex items-center rounded-full focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none max-md:min-h-11"
                       >
-                        {c}
+                        <span className="rounded-full bg-status-andamento-bg px-2 font-mono text-[13px] leading-5 font-medium text-status-andamento group-hover:underline">
+                          {c}
+                        </span>
                       </button>
                     ))}
                   </p>
@@ -320,7 +313,6 @@ export default function PlanejamentoPage() {
                 <button
                   type="button"
                   onClick={criarSemestre}
-                  aria-label={`Criar semestre ${proximo}`}
                   className="flex h-40 w-[200px] shrink-0 snap-start flex-col self-start items-center justify-center gap-2 rounded-lg border border-dashed border-line/70 text-[15px] leading-6 font-medium text-imd-blue-dark transition-colors hover:border-imd-blue-dark hover:bg-imd-blue-50 focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none"
                 >
                   <Plus className="size-5" aria-hidden="true" />
@@ -395,7 +387,7 @@ function Dica({ alvo, limite }) {
 }
 
 const ESTILO_MENSAGEM = {
-  erro: { classe: 'border-destructive bg-destructive text-white', icone: CircleAlert },
+  erro: { classe: 'border-destructive bg-destructive text-primary-foreground', icone: CircleAlert },
   aviso: { classe: 'border-warning/40 bg-warning-bg text-warning', icone: TriangleAlert },
   sucesso: { classe: 'border-status-aprovada-border bg-status-aprovada-bg text-status-aprovada', icone: CircleCheck },
 }
@@ -417,7 +409,7 @@ function Mensagem({ mensagem, onFechar, onDesfazer }) {
       {mensagem.desfazer && (
         <Button
           variant="ghost"
-          className="h-10 shrink-0 text-current hover:bg-black/5 hover:text-current max-md:h-11"
+          className="h-10 shrink-0 text-current hover:bg-night/5 hover:text-current max-md:h-11"
           onClick={() => onDesfazer(mensagem.desfazer)}
         >
           <Undo2 aria-hidden="true" />
@@ -427,7 +419,7 @@ function Mensagem({ mensagem, onFechar, onDesfazer }) {
       <Button
         variant="ghost"
         size="icon-lg"
-        className="shrink-0 text-current hover:bg-black/10 hover:text-current max-md:size-11"
+        className="shrink-0 text-current hover:bg-night/10 hover:text-current max-md:size-11"
         onClick={onFechar}
         aria-label="Fechar mensagem"
       >

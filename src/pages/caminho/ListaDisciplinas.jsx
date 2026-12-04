@@ -35,7 +35,7 @@ export default function ListaDisciplinas({ codigos, catalogo, onAbrir, limite = 
                 data-em-comum={emComum ? 'true' : undefined}
                 title={comp ? `${codigo} ${tituloCaixa(comp.nome)}` : codigo}
                 className={cn(
-                  'flex min-h-10 w-full min-w-0 items-center gap-2 rounded-md px-2 py-1 text-left text-[13px] leading-5 transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none',
+                  'flex min-h-10 max-md:min-h-11 w-full min-w-0 items-center gap-2 rounded-md px-2 py-1 text-left text-[13px] leading-5 transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none',
                   emComum && 'bg-imd-blue-50',
                 )}
               >
@@ -56,7 +56,7 @@ export default function ListaDisciplinas({ codigos, catalogo, onAbrir, limite = 
         <button
           type="button"
           onClick={() => setTodas((v) => !v)}
-          className="min-h-10 w-fit rounded-md px-2 text-left text-[13px] leading-5 font-medium text-imd-blue-dark hover:underline focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none"
+          className="min-h-10 max-md:min-h-11 w-fit rounded-md px-2 text-left text-[13px] leading-5 font-medium text-imd-blue-dark hover:underline focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none"
         >
           {todas ? 'Mostrar menos' : `e mais ${resto}`}
         </button>

@@ -17,7 +17,7 @@ export default function StatCard({ rotulo, valor, contexto, icone: Icone, progre
         {rotulo}
       </span>
       <span className="text-4xl leading-10 font-bold tabular-nums text-foreground">{valor}</span>
-      {progresso != null && <ProgressBar valor={progresso} mostrarValor={false} />}
+      {progresso != null && <ProgressBar valor={progresso} mostrarValor={false} rotuloAcessivel={rotulo} />}
       {contexto && <span className="text-[13px] leading-5 text-muted-foreground tabular-nums">{contexto}</span>}
       {children}
     </div>

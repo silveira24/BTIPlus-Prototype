@@ -130,3 +130,10 @@ progressoCaminho(aluno, caminho, catalogo) -> { chCumprida, chMinima, obrigatori
 **Dados:** alunos `ana` (início, sem vínculo/consentimento, histórico vazio — o histórico de exemplo vem de `historicoExemplo('ana')` em `src/data/historicosExemplo.js`), `bruno` (ES, meio, sincronização antiga), `carla` (CC, fim, plano 2027.1). **Ids do PES têm acento**, como em `pes.json`: `'inteligência-artificial'`, `'ciência-de-dados'` etc.
 
 **Testes (`e2e/helpers.js`):** `entrarComo(page, perfilId, {verificarVinculo = true})`, `resetarDados(page)`, `listarAlunos(page)`, `esperarStore(page)`, `capturar(page, nome, opcoes)`, `DESKTOP`, `CELULAR`.
+
+## Notas do E10 (polimento)
+
+- **Componentes:** `AvisoSemHistorico({mensagem})` em `@/components/common` (aviso info com "Enviar histórico", usado no mapa, no caminho e no planejamento quando o aluno ainda não enviou o histórico; o painel usa `EmptyState`). `ProgressBar` aceita `rotuloAcessivel` quando não há rótulo visível. O botão "Restaurar dados de demonstração" também fica na tela de entrada.
+- **Alvos de toque:** `Button`, `Input` e `SelectTrigger` têm `max-md:min-h-11` (44px abaixo de 768px); botões e links próprios das páginas usam `min-h-10 max-md:min-h-11`.
+- **Carregamento:** etapas encenadas mostram `Loader2` no passo em curso e, no envio do histórico, um `Skeleton` no formato do resumo.
+- **Testes:** `e10-auditoria.spec.js` (capturas `e10-*`, axe, fonte, mono, selos, rolagem, alvos de 44px, teclado), `e10-pronto.spec.js` (critérios de pronto do E4 e do E7) e `e10-roteiro.spec.js` (roteiro de demonstração). `PREVIEW=1 npx playwright test` (ou `npm run test:roteiro`) roda o roteiro contra a build de produção (`npm run build` + `vite preview` na porta 4173). `actionTimeout` de 15s faz o teste falhar rápido quando um elemento não aparece.

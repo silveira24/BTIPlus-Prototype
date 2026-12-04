@@ -32,7 +32,7 @@ export default function FiltrosMatriz({ tipo, onTipo, situacoes, onSituacoes, co
               aria-pressed={tipo === t.id}
               onClick={() => onTipo(t.id)}
               className={cn(
-                'h-9 rounded-[5px] px-3 text-[15px] leading-6 font-medium transition-colors',
+                'h-9 max-md:h-11 rounded-[5px] px-3 text-[15px] leading-6 font-medium transition-colors',
                 tipo === t.id ? 'bg-imd-blue-50 text-imd-blue' : 'text-muted-foreground hover:text-foreground',
                 foco,
               )}
@@ -47,7 +47,7 @@ export default function FiltrosMatriz({ tipo, onTipo, situacoes, onSituacoes, co
             aria-pressed={soCaminho}
             onClick={() => onSoCaminho(!soCaminho)}
             className={cn(
-              'inline-flex h-10 items-center gap-1.5 rounded-full border px-3 text-[13px] leading-5 font-medium transition-colors',
+              'inline-flex h-10 max-md:h-11 items-center gap-1.5 rounded-full border px-3 text-[13px] leading-5 font-medium transition-colors',
               soCaminho ? 'border-path-pes bg-path-pes-bg text-path-pes' : 'border-border bg-card text-foreground hover:border-imd-blue-dark',
               foco,
             )}
@@ -64,7 +64,7 @@ export default function FiltrosMatriz({ tipo, onTipo, situacoes, onSituacoes, co
               onSituacoes([])
               onSoCaminho(false)
             }}
-            className={cn('inline-flex h-10 items-center gap-1 rounded-md px-2 text-[13px] leading-5 font-medium text-imd-blue-dark hover:underline', foco)}
+            className={cn('inline-flex h-10 max-md:h-11 items-center gap-1 rounded-md px-2 text-[13px] leading-5 font-medium text-imd-blue-dark hover:underline', foco)}
           >
             <X className="size-4" aria-hidden="true" />
             Limpar filtros
@@ -85,14 +85,14 @@ export default function FiltrosMatriz({ tipo, onTipo, situacoes, onSituacoes, co
               data-situacao={s}
               onClick={() => alternar(s)}
               className={cn(
-                'inline-flex h-10 items-center gap-1.5 rounded-full border px-3 text-[13px] leading-5 font-medium transition-colors',
+                'inline-flex h-10 max-md:h-11 items-center gap-1.5 rounded-full border px-3 text-[13px] leading-5 font-medium transition-colors',
                 ativo ? info.badge : 'border-border bg-card text-foreground hover:border-imd-blue-dark',
                 foco,
               )}
             >
               <Icone className="size-4" style={ativo ? undefined : { color: info.cor }} aria-hidden="true" />
               {info.rotulo}
-              <span className={cn('tabular-nums', ativo ? 'opacity-90' : 'text-muted-foreground')}>{contagens[s] ?? 0}</span>
+              <span className={cn('tabular-nums', ativo ? '' : 'text-muted-foreground')}>{contagens[s] ?? 0}</span>
             </button>
           )
         })}

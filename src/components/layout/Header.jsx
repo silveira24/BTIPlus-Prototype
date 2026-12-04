@@ -33,7 +33,7 @@ export default function Header({ titulo, aoAbrirMenu }) {
       <Button variant="ghost" size="icon-lg" className="md:hidden" onClick={aoAbrirMenu} aria-label="Abrir menu de navegação">
         <Menu className="size-5" />
       </Button>
-      <h2 className="min-w-0 flex-1 truncate text-xl leading-7 font-semibold text-foreground">{titulo}</h2>
+      <p className="min-w-0 flex-1 truncate text-lg leading-7 font-semibold text-foreground sm:text-xl">{titulo}</p>
 
       {perfil && (
         <div className="flex items-center gap-3" data-testid="perfil-ativo">
@@ -46,7 +46,7 @@ export default function Header({ titulo, aoAbrirMenu }) {
             <span className="truncate text-[15px] leading-5 font-semibold text-foreground">{perfil.nome}</span>
             <span className="truncate text-[13px] leading-5 text-muted-foreground">{subtitulo}</span>
           </div>
-          <Button variant="outline" className="h-10" onClick={trocarPerfil} aria-label="Trocar perfil">
+          <Button variant="outline" className="h-10 max-md:min-w-11" onClick={trocarPerfil} aria-label="Trocar perfil">
             <Repeat aria-hidden="true" />
             <span className="hidden sm:inline">Trocar perfil</span>
           </Button>

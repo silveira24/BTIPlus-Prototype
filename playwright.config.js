@@ -1,11 +1,21 @@
 import { defineConfig, devices } from '@playwright/test'
 
 // Testes de navegador do BTI+: um arquivo por épico em e2e/ (e1.spec.js, e3.spec.js, ...)
-// PORT=5174 npx playwright test e2e/e3.spec.js  → servidor e pasta de resultados próprios (épicos em paralelo)
-const PORT = Number(process.env.PORT || 5173)
+// - npx playwright test                     → todas as specs contra o servidor de desenvolvimento (porta 5173)
+// - PORT=5174 npx playwright test e2e/e3...  → servidor e pasta de resultados próprios (épicos em paralelo)
+// - PREVIEW=1 npx playwright test           → build de produção (npm run build + vite preview na porta 4173),
+//   só com o roteiro de demonstração (e10-roteiro), como na versão publicada. As outras specs importam
+//   módulos de /src no navegador, o que só existe no servidor de desenvolvimento.
+const PREVIEW = Boolean(process.env.PREVIEW)
+const PORT = Number(process.env.PORT || (PREVIEW ? 4173 : 5173))
+const COMANDO = PREVIEW
+  ? `npm run build && npx vite preview --port ${PORT} --strictPort`
+  : `npx vite --port ${PORT} --strictPort --bypass-lock`
+
 export default defineConfig({
   testDir: './e2e',
-  outputDir: `test-results/${PORT}`,
+  testMatch: PREVIEW ? /e10-roteiro\.spec\.js$/ : /.*\.spec\.js$/,
+  outputDir: `test-results/${PREVIEW ? 'preview' : PORT}`,
   fullyParallel: false,
   workers: 1,
   retries: 0,
@@ -15,12 +25,15 @@ export default defineConfig({
     locale: 'pt-BR',
     viewport: { width: 1440, height: 900 },
     trace: 'retain-on-failure',
+    // Falha rápido em vez de esperar o tempo total do teste quando um elemento não aparece
+    actionTimeout: 15_000,
   },
-  projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 } } }],
+  projects: [{ name: PREVIEW ? 'producao' : 'chromium', use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 } } }],
   webServer: {
-    command: `npx vite --port ${PORT} --strictPort --bypass-lock`,
+    command: COMANDO,
     url: `http://localhost:${PORT}`,
-    reuseExistingServer: true,
-    timeout: 60_000,
+    // Na build de produção sempre sobe um servidor novo (garante que a build testada é a atual)
+    reuseExistingServer: !PREVIEW,
+    timeout: 120_000,
   },
 })

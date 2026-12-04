@@ -17,6 +17,7 @@ const CORES_SEGMENTOS = ['bg-imd-blue', 'bg-imd-blue-mid', 'bg-imd-blue-light']
  * @param {string} [textoValor] substitui o percentual exibido (ex.: "1.380 de 2.600h")
  * @param {boolean} [mostrarValor=true] exibe o número em texto
  * @param {string} [corClasse] classe do preenchimento na barra simples (ex.: 'bg-warning' perto do limite)
+ * @param {string} [rotuloAcessivel] nome da barra para leitores de tela quando não há rótulo visível
  * @param {Function} [formatarSegmento] formata o valor de cada segmento na legenda (padrão: número puro)
  */
 export default function ProgressBar({
@@ -28,6 +29,7 @@ export default function ProgressBar({
   mostrarValor = true,
   corClasse = 'bg-imd-blue',
   formatarSegmento = (v) => v,
+  rotuloAcessivel,
   className,
 }) {
   const limitar = (v) => Math.max(0, Math.min(100, max > 0 ? (v / max) * 100 : 0))
@@ -49,7 +51,7 @@ export default function ProgressBar({
         aria-valuemin={0}
         aria-valuemax={max}
         aria-valuenow={total}
-        aria-label={rotulo}
+        aria-label={rotuloAcessivel ?? rotulo ?? 'Progresso'}
         className="flex h-2 w-full overflow-hidden rounded-full bg-muted"
       >
         {segmentos ? (

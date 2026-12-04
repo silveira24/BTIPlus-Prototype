@@ -102,8 +102,10 @@ test('selecionar destaca a cadeia e esmaece o resto; clicar no fundo limpa', asy
   // Não relacionadas
   for (const c of ['IMD0017', 'IMD0018', 'DIM0125']) {
     await expect(no(page, c)).toHaveAttribute('data-esmaecido', 'true')
-    const opacidade = await no(page, c).evaluate((e) => getComputedStyle(e.closest('.react-flow__node')).opacity)
-    expect(Number(opacidade)).toBeCloseTo(0.3, 1)
+    // A opacidade tem transição: espera ela terminar
+    await expect
+      .poll(async () => Number(await no(page, c).evaluate((e) => getComputedStyle(e.closest('.react-flow__node')).opacity)))
+      .toBeCloseTo(0.3, 1)
   }
   // Arestas destacadas em imd-blue
   const azuis = await page.locator('.react-flow__edge-path').evaluateAll((els) =>

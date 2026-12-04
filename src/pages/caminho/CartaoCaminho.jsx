@@ -112,7 +112,7 @@ export default function CartaoCaminho({
       </div>
 
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border pt-4">
-        <label className="flex min-h-10 cursor-pointer items-center gap-2 text-[15px] leading-6 select-none">
+        <label className="flex min-h-10 max-md:min-h-11 cursor-pointer items-center gap-2 text-[15px] leading-6 select-none">
           <input
             type="checkbox"
             checked={comparando}

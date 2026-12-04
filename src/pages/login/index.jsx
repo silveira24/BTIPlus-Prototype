@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button'
 import { ADMIN, useStore } from '@/store'
 import { iniciais, nomeMatriz } from '@/lib/format'
 import Marca, { GRADIENTE_IMD } from '@/components/layout/Marca'
+import RestaurarDadosDialog from '@/components/layout/RestaurarDadosDialog'
 import { cn } from '@/lib/utils'
 
 // Tempo do "redirecionamento" encenado para a conta institucional
@@ -147,9 +148,11 @@ export default function LoginPage() {
           </section>
         )}
 
-        <p className="border-t border-border pt-4 text-center text-xs leading-5 text-muted-foreground">
-          Protótipo acadêmico — dados fictícios
-        </p>
+        <div className="flex flex-col items-center gap-1 border-t border-border pt-4">
+          {/* Para a apresentação: volta tudo ao estado inicial sem precisar entrar */}
+          <RestaurarDadosDialog className="h-10 text-muted-foreground hover:text-imd-blue-dark" />
+          <p className="text-center text-xs leading-5 text-muted-foreground">Protótipo acadêmico — dados fictícios</p>
+        </div>
       </main>
     </div>
   )

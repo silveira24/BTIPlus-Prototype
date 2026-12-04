@@ -125,9 +125,11 @@ function Conclusao({ projecao, invalidos, onAbrir }) {
                 key={c}
                 type="button"
                 onClick={() => onAbrir(c)}
-                className="rounded-full border border-imd-blue/30 bg-card px-2 font-mono text-[13px] leading-6 font-medium hover:border-imd-blue-dark focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none"
+                className="group inline-flex items-center rounded-full focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none max-md:min-h-11"
               >
-                {c}
+                <span className="rounded-full border border-imd-blue/30 bg-card px-2 font-mono text-[13px] leading-6 font-medium group-hover:border-imd-blue-dark">
+                  {c}
+                </span>
               </button>
             ))}
             {faltam.length > 12 && <span>e mais {faltam.length - 12}</span>}

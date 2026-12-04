@@ -16,6 +16,7 @@ import {
   Upload,
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { Skeleton } from '@/components/ui/skeleton'
 import { EtapasEncenadas, useEtapasEncenadas } from '@/components/common'
 import { useStore } from '@/store'
 import { formatarCH, formatarPercentual } from '@/lib/format'
@@ -203,7 +204,7 @@ export default function EnvioHistorico({ aluno }) {
             </Button>
           </div>
 
-          <label className="flex min-h-10 cursor-pointer items-center gap-2 self-start rounded-md text-[13px] leading-5 text-muted-foreground has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-imd-blue-dark has-[:focus-visible]:ring-offset-2">
+          <label className="flex min-h-10 max-md:min-h-11 cursor-pointer items-center gap-2 self-start rounded-md text-[13px] leading-5 text-muted-foreground has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-imd-blue-dark has-[:focus-visible]:ring-offset-2">
             <input
               type="checkbox"
               className="size-4 accent-imd-blue"
@@ -225,7 +226,19 @@ export default function EnvioHistorico({ aluno }) {
           </div>
           <EtapasEncenadas etapas={ETAPAS} estados={estados} erro={erro} rotulo="Etapas da validação do histórico" />
 
-          {fase === 'executando' && <p className="text-[13px] leading-5 text-muted-foreground">Aguarde, isso leva poucos segundos.</p>}
+          {fase === 'executando' && (
+            // Carregamento no formato do resumo que vem a seguir (DESIGN.md §5: Skeleton, nunca spinner de tela cheia)
+            <div className="flex flex-col gap-3 border-t border-border pt-6" data-testid="resumo-carregando">
+              <p className="text-[13px] leading-5 text-muted-foreground">Aguarde, isso leva poucos segundos. Preparando o resumo das alterações…</p>
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-3" aria-hidden="true">
+                <Skeleton className="h-20 bg-muted" />
+                <Skeleton className="h-20 bg-muted" />
+                <Skeleton className="h-20 bg-muted" />
+              </div>
+              <Skeleton className="h-4 w-2/3 bg-muted" aria-hidden="true" />
+              <Skeleton className="h-4 w-1/2 bg-muted" aria-hidden="true" />
+            </div>
+          )}
 
           {fase === 'erro' && (
             <div className="flex flex-col gap-3">

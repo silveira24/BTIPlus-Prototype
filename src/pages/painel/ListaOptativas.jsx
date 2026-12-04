@@ -88,7 +88,7 @@ export default function ListaOptativas({ optativas, eletivas, passa, filtroAtivo
               {d.equivalente ? (
                 <SeloEquivalencia codigo={d.equivalente} />
               ) : (
-                d.natureza === 'eletiva' && <span className="text-[13px] leading-5 opacity-90">Eletiva (fora da matriz)</span>
+                d.natureza === 'eletiva' && <span className="text-[13px] leading-5">Eletiva (fora da matriz)</span>
               )}
             </CourseCard>
           ))}

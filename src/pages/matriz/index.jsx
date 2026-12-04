@@ -175,9 +175,9 @@ export default function MatrizPage() {
               </SelectContent>
             </Select>
           </div>
-          <div className="flex h-10 items-center gap-3 sm:col-span-2 lg:col-span-1">
+          <div className="flex h-10 max-md:h-11 items-center gap-3 sm:col-span-2 lg:col-span-1">
             <Switch id="filtro-arquivadas" checked={mostrarArquivadas} onCheckedChange={setMostrarArquivadas} />
-            <Label htmlFor="filtro-arquivadas" className="cursor-pointer whitespace-nowrap">
+            <Label htmlFor="filtro-arquivadas" className="cursor-pointer whitespace-nowrap max-md:min-h-11">
               Mostrar arquivadas{totalArquivadas > 0 ? ` (${totalArquivadas})` : ''}
             </Label>
           </div>
@@ -383,14 +383,14 @@ function Paginacao({ pagina, paginas, total, inicio, fim, aoMudar }) {
         {inicio}–{fim} de {total} disciplinas
       </p>
       <div className="flex items-center gap-2">
-        <Button variant="outline" className="h-10" onClick={() => aoMudar(pagina - 1)} disabled={pagina === 0} aria-label="Página anterior">
+        <Button variant="outline" className="h-10 max-md:min-w-11" onClick={() => aoMudar(pagina - 1)} disabled={pagina === 0} aria-label="Página anterior">
           <ChevronLeft aria-hidden="true" />
           <span className="hidden sm:inline">Anterior</span>
         </Button>
         <span className="text-[13px] text-muted-foreground tabular-nums">
           {pagina + 1} / {paginas}
         </span>
-        <Button variant="outline" className="h-10" onClick={() => aoMudar(pagina + 1)} disabled={pagina >= paginas - 1} aria-label="Próxima página">
+        <Button variant="outline" className="h-10 max-md:min-w-11" onClick={() => aoMudar(pagina + 1)} disabled={pagina >= paginas - 1} aria-label="Próxima página">
           <span className="hidden sm:inline">Próxima</span>
           <ChevronRight aria-hidden="true" />
         </Button>

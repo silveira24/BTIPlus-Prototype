@@ -109,7 +109,7 @@ export default function ListaDisponiveis({ className, disponiveis, alvo, periodo
               </SelectTrigger>
               <SelectContent>
                 {periodos.map((p) => (
-                  <SelectItem key={p} value={p} className="min-h-10">
+                  <SelectItem key={p} value={p} className="min-h-10 max-md:min-h-11">
                     {p}
                   </SelectItem>
                 ))}
@@ -212,8 +212,8 @@ function Alternar({ ativo, onClick, desabilitado, children }) {
       disabled={desabilitado}
       onClick={onClick}
       className={cn(
-        'inline-flex min-h-10 items-center rounded-full border px-3 text-[13px] leading-5 font-medium transition-colors focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none disabled:opacity-50 max-md:min-h-11',
-        ativo ? 'border-imd-blue bg-imd-blue text-white' : 'border-border bg-card text-foreground hover:border-imd-blue-dark',
+        'inline-flex min-h-10 max-md:min-h-11 items-center rounded-full border px-3 text-[13px] leading-5 font-medium transition-colors focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none disabled:opacity-50 max-md:min-h-11',
+        ativo ? 'border-imd-blue bg-imd-blue text-primary-foreground' : 'border-border bg-card text-foreground hover:border-imd-blue-dark',
       )}
     >
       {children}
@@ -309,7 +309,7 @@ function ItemDisponivel({ d, alvo, estado, onAdicionar, onAbrir }) {
         size="icon-lg"
         className={cn(
           'size-10 shrink-0 max-md:size-11',
-          liberada ? 'border-imd-blue text-imd-blue hover:bg-imd-blue hover:text-white' : 'text-muted-foreground',
+          liberada ? 'border-imd-blue text-imd-blue hover:bg-imd-blue hover:text-primary-foreground' : 'text-muted-foreground',
         )}
         onClick={() => onAdicionar(d.codigo)}
         aria-label={`Adicionar ${d.codigo} a ${alvo ?? 'um novo semestre'}`}

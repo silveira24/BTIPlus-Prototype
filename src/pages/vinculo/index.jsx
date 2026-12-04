@@ -131,7 +131,7 @@ export default function VinculoPage() {
                 Enviar atestado e verificar
               </Button>
 
-              <label className="flex min-h-10 cursor-pointer items-center gap-2 self-start rounded-md text-[13px] leading-5 text-muted-foreground has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-imd-blue-dark has-[:focus-visible]:ring-offset-2">
+              <label className="flex min-h-10 max-md:min-h-11 cursor-pointer items-center gap-2 self-start rounded-md text-[13px] leading-5 text-muted-foreground has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-imd-blue-dark has-[:focus-visible]:ring-offset-2">
                 <input
                   type="checkbox"
                   className="size-4 accent-imd-blue"

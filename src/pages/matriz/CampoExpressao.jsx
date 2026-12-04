@@ -38,7 +38,7 @@ export default function CampoExpressao({ id, rotulo, valor, aoMudar, analise, co
       <div id={idMsg} aria-live="polite" className="flex flex-col gap-2">
         {analise.erro && (
           <p
-            className="flex items-start gap-2 rounded-md bg-destructive px-3 py-2 text-[13px] leading-5 text-white"
+            className="flex items-start gap-2 rounded-md bg-destructive px-3 py-2 text-[13px] leading-5 text-primary-foreground"
             data-testid={`${id}-erro`}
           >
             <CircleX className="mt-0.5 size-4 shrink-0" aria-hidden="true" />

@@ -83,12 +83,12 @@ export default function ColunaSemestre({
             type="button"
             onClick={() => onSelecionar(periodo)}
             aria-pressed={alvo}
-            aria-label={`Semestre ${periodo}${alvo ? ' (semestre-alvo)' : ': escolher como semestre-alvo'}`}
-            className="-mx-1 flex min-h-10 items-center gap-2 rounded-md px-1 text-left focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none"
+            className="-mx-1 flex min-h-10 max-md:min-h-11 items-center gap-2 rounded-md px-1 text-left focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none"
           >
+            <span className="sr-only">Semestre </span>
             <h3 className="text-xl leading-7 font-semibold tabular-nums">{periodo}</h3>
             {alvo ? (
-              <span className="inline-flex items-center gap-1 rounded-full bg-imd-blue px-2 py-0.5 text-[13px] leading-5 font-medium text-white">
+              <span className="inline-flex items-center gap-1 rounded-full bg-imd-blue px-2 py-0.5 text-[13px] leading-5 font-medium text-primary-foreground">
                 <Crosshair className="size-3.5" aria-hidden="true" />
                 Semestre-alvo
               </span>
@@ -141,7 +141,7 @@ export default function ColunaSemestre({
           )}
           {carga === 'excedido' && (
             <p
-              className="flex items-start gap-1.5 rounded-md bg-destructive px-2 py-1.5 text-[13px] leading-5 font-medium text-white"
+              className="flex items-start gap-1.5 rounded-md bg-destructive px-2 py-1.5 text-[13px] leading-5 font-medium text-primary-foreground"
               data-testid="aviso-carga"
             >
               <CircleAlert className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
@@ -219,7 +219,7 @@ function CartaoPlanejado({ codigo, periodo, comp, validacao, caminhos, outrosPer
                 <Button
                   variant="ghost"
                   size="icon-lg"
-                  className="size-10 text-current hover:bg-black/5 max-md:size-11"
+                  className="size-10 text-current hover:bg-night/5 max-md:size-11"
                   aria-label={`Mover ${codigo} para outro semestre`}
                 >
                   <ArrowLeftRight className="size-4" aria-hidden="true" />
@@ -228,7 +228,7 @@ function CartaoPlanejado({ codigo, periodo, comp, validacao, caminhos, outrosPer
               <DropdownMenuContent align="end">
                 <DropdownMenuLabel>Mover {codigo} para</DropdownMenuLabel>
                 {outrosPeriodos.map((p) => (
-                  <DropdownMenuItem key={p} className="min-h-10" onSelect={() => onMover(codigo, p)}>
+                  <DropdownMenuItem key={p} className="min-h-10 max-md:min-h-11" onSelect={() => onMover(codigo, p)}>
                     {p}
                   </DropdownMenuItem>
                 ))}
@@ -238,7 +238,7 @@ function CartaoPlanejado({ codigo, periodo, comp, validacao, caminhos, outrosPer
           <Button
             variant="ghost"
             size="icon-lg"
-            className="size-10 text-current hover:bg-black/5 max-md:size-11"
+            className="size-10 text-current hover:bg-night/5 max-md:size-11"
             onClick={() => onRemover(codigo, periodo)}
             aria-label={`Remover ${codigo} de ${periodo}`}
           >
@@ -250,7 +250,7 @@ function CartaoPlanejado({ codigo, periodo, comp, validacao, caminhos, outrosPer
         type="button"
         onClick={() => onAbrir(codigo)}
         title={`${codigo} ${nome}`}
-        className="-mt-1 line-clamp-2 rounded-sm text-left text-[15px] leading-5 font-medium text-foreground hover:underline focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none"
+        className="-mt-1 line-clamp-2 rounded-sm text-left text-[15px] leading-5 max-md:py-3 font-medium text-foreground hover:underline focus-visible:ring-2 focus-visible:ring-imd-blue-dark focus-visible:ring-offset-2 focus-visible:outline-none"
       >
         {nome}
       </button>

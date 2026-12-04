@@ -3,7 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Background, Controls, MarkerType, Panel, ReactFlow, ReactFlowProvider, useReactFlow } from '@xyflow/react'
 import '@xyflow/react/dist/style.css'
 import { MousePointerClick, Network, X } from 'lucide-react'
-import { EmptyState, PageHeader } from '@/components/common'
+import { AvisoSemHistorico, EmptyState, PageHeader } from '@/components/common'
 import { Sheet, SheetContent, SheetDescription, SheetTitle } from '@/components/ui/sheet'
 import { ORDEM_SITUACOES } from '@/lib/status'
 import { codigoEquivalenteCursado } from '@/lib/progresso'
@@ -13,6 +13,21 @@ import { COR_ARESTA, COR_DESTAQUE, NO_ALTURA, NO_LARGURA, arestaDestacada, monta
 import { tiposDeNo } from './Nos'
 import Legenda from './Legenda'
 import PainelDisciplina from './PainelDisciplina'
+
+// Rótulos de acessibilidade do React Flow em português (o padrão vem em inglês)
+const ROTULOS_ACESSIBILIDADE = {
+  'node.a11yDescription.default': 'Pressione Enter ou Espaço para selecionar a disciplina.',
+  'node.a11yDescription.keyboardDisabled': 'Pressione Enter ou Espaço para selecionar a disciplina.',
+  'node.a11yDescription.ariaLiveMessage': ({ direction }) => `Disciplina movida para ${direction}`,
+  'edge.a11yDescription.default': 'Ligação de requisito entre disciplinas.',
+  'controls.ariaLabel': 'Controles do mapa',
+  'controls.zoomIn.ariaLabel': 'Aproximar',
+  'controls.zoomOut.ariaLabel': 'Afastar',
+  'controls.fitView.ariaLabel': 'Enquadrar o mapa',
+  'controls.interactive.ariaLabel': 'Alternar interatividade',
+  'minimap.ariaLabel': 'Minimapa',
+  'handle.ariaLabel': 'Conector',
+}
 
 const CONSULTA_DESKTOP = '(min-width: 1024px)'
 // Espaço no topo do enquadramento para a legenda (canto superior direito) não cobrir os nós
@@ -170,8 +185,9 @@ function Grafo({ aluno, catalogo, grafo, selecionado, aoSelecionar, desktop }) {
       maxZoom={1.6}
       proOptions={{ hideAttribution: true }}
       aria-label="Mapa de pré-requisitos"
+      ariaLabelConfig={ROTULOS_ACESSIBILIDADE}
     >
-      <Background variant="dots" gap={16} size={1} color="#C9CACB" />
+      <Background variant="dots" gap={16} size={1} color="#95989A" />
       <Controls position="bottom-left" showInteractive={false} />
       {desktop && (
         <Panel position="top-right">
@@ -221,6 +237,10 @@ export default function MapaPage() {
     <>
       <PageHeader titulo="Mapa de pré-requisitos" descricao={descricao} />
 
+      {!aluno.historico?.length && (
+        <AvisoSemHistorico mensagem="Você ainda não enviou o histórico: o mapa mostra todas as disciplinas como ainda não cursadas." />
+      )}
+
       {!desktop && <Legenda situacoes={situacoesPresentes} />}
 
       <div className="flex gap-4">
@@ -249,7 +269,7 @@ export default function MapaPage() {
               type="button"
               onClick={() => setSelecionado(null)}
               aria-label="Fechar detalhes da disciplina"
-              className="absolute top-3 right-3 inline-flex size-8 items-center justify-center rounded-md text-muted-foreground hover:bg-subtle hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-imd-blue-dark"
+              className="absolute top-2 right-2 inline-flex size-10 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-imd-blue-dark"
             >
               <X className="size-4" aria-hidden="true" />
             </button>

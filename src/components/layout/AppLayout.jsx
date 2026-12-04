@@ -14,9 +14,12 @@ export default function AppLayout({ navegacao = [] }) {
   const titulo = navegacao.find((item) => item.caminho === pathname)?.rotulo ?? 'BTI+'
 
   return (
-    <div className="min-h-svh bg-background">
-      <aside className="fixed inset-y-0 left-0 z-40 hidden w-[248px] border-r border-border md:block">
-        <Sidebar navegacao={navegacao} />
+    <div className="min-h-svh bg-background md:flex">
+      {/* A barra ocupa a altura toda: o <aside> estica com a página (fundo panel) e o conteúdo fica fixo no topo */}
+      <aside className="z-40 hidden w-[248px] shrink-0 border-r border-border bg-panel md:block">
+        <div className="sticky top-0 h-svh">
+          <Sidebar navegacao={navegacao} />
+        </div>
       </aside>
 
       <Sheet open={menuAberto} onOpenChange={setMenuAberto}>
@@ -27,7 +30,7 @@ export default function AppLayout({ navegacao = [] }) {
         </SheetContent>
       </Sheet>
 
-      <div className="flex min-h-svh min-w-0 flex-col md:pl-[248px]">
+      <div className="flex min-h-svh min-w-0 flex-1 flex-col">
         <Header titulo={titulo} aoAbrirMenu={() => setMenuAberto(true)} />
         <main className="flex-1 px-4 py-8 md:px-8">
           <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-8">

@@ -65,8 +65,8 @@ export default function CourseCard({
         )}
       >
         <span className="flex items-center justify-between gap-2">
-          <span className="font-mono text-[13px] leading-5 font-medium opacity-90">{codigo}</span>
-          {ch != null && <span className="text-[13px] leading-5 tabular-nums opacity-90">{formatarCH(ch)}</span>}
+          <span className="font-mono text-[13px] leading-5 font-medium">{codigo}</span>
+          {ch != null && <span className="text-[13px] leading-5 tabular-nums">{formatarCH(ch)}</span>}
         </span>
         <span className="truncate text-[13px] leading-5 font-medium">{nomeFormatado}</span>
         {children}
