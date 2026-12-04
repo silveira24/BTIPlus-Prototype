@@ -19,4 +19,34 @@ export const criarAlunosSlice = (estadoInicial) => (set) => ({
       if (!atual) return {}
       return { alunos: { ...estado.alunos, [id]: { ...atual, vinculoVerificado: true } } }
     }),
+
+  // E4: aceite do termo de consentimento LGPD (guarda a data do aceite)
+  aceitarConsentimento: (id) =>
+    set((estado) => {
+      const atual = estado.alunos[id]
+      if (!atual) return {}
+      return { alunos: { ...estado.alunos, [id]: { ...atual, consentimentoLGPD: true, consentimentoEm: new Date().toISOString() } } }
+    }),
+
+  // E4: revoga o consentimento. Neste protótipo o histórico já salvo é mantido,
+  // mas um novo envio fica bloqueado até o termo ser aceito de novo.
+  revogarConsentimento: (id) =>
+    set((estado) => {
+      const atual = estado.alunos[id]
+      if (!atual) return {}
+      return { alunos: { ...estado.alunos, [id]: { ...atual, consentimentoLGPD: false, consentimentoEm: null, consentimentoRevogadoEm: new Date().toISOString() } } }
+    }),
+
+  // E4: grava o histórico extraído do PDF e a data da sincronização
+  sincronizarHistorico: (id, historicoNovo) =>
+    set((estado) => {
+      const atual = estado.alunos[id]
+      if (!atual) return {}
+      return {
+        alunos: {
+          ...estado.alunos,
+          [id]: { ...atual, historico: historicoNovo, ultimaSincronizacao: new Date().toISOString() },
+        },
+      }
+    }),
 })
